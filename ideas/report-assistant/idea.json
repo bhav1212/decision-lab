@@ -1,0 +1,25 @@
+{
+  "idea": "Let an AI answer questions from our reports, instead of searching them",
+  "today": "search box",
+  "plan": "4B",
+  "options": {
+    "4B": [],
+    "4B, checked": ["people check the source"],
+    "4B, perfect search": ["a perfect search"],
+    "4B, perfect search, checked": ["a perfect search", "people check the source"],
+    "9B": ["a bigger model"],
+    "9B, checked": ["a bigger model", "people check the source"],
+    "9B, perfect search": ["a bigger model", "a perfect search"],
+    "9B, perfect search, checked": ["a bigger model", "a perfect search", "people check the source"],
+    "2B": ["a smaller model"],
+    "2B, checked": ["a smaller model", "people check the source"],
+    "2B, perfect search": ["a smaller model", "a perfect search"],
+    "2B, perfect search, checked": ["a smaller model", "a perfect search", "people check the source"]
+  },
+  "bar": {
+    "right": 70,
+    "wrong": 5,
+    "saves": 20,
+    "cents": 1
+  }
+}

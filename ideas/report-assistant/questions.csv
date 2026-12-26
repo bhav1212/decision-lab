@@ -1,0 +1,125 @@
+id,set,kind,question,reports,answer,accept,old_report,old_answer
+T001,test,plain,How many objects were repaired at the repair café in half a year?,4,207,207,,
+T002,test,plain,How far can the electric bus on line 6 drive on a full battery in winter?,15,145 kilometres,145,,
+T003,test,plain,What does an electric bus cost?,15,"590,000 euros",590000,,
+T004,test,plain,How many litres of water did the drinking fountains give out?,16,"74,000",74000,,
+T005,test,plain,How often is the water from the drinking fountains tested?,16,Every four weeks,4 weeks|monthly|once a month|every month,,
+T006,test,plain,Between what hours do the robot mowers drive?,17,9 to 5,9.*(5|17),,
+T007,test,plain,How many books does the library van carry?,18,"2,400",2400,,
+T008,test,plain,How old is the library van?,18,14 years,14,,
+T009,test,plain,How many children took part in the free swimming courses?,20,160,160,,
+T010,test,plain,By how much did the ordinary rubbish shrink in the Birkenhof estate?,22,19 percent,19,,
+T011,test,plain,How many tonnes of wood chips does the indoor pool's boiler burn in a year?,23,About 900,900,,
+T012,test,plain,How much did heating costs at the indoor pool fall in the first year?,23,"85,000 euros",85000,,
+T013,test,plain,When is the quiet hour at the supermarket?,25,Tuesdays from 6 to 8 in the evening,tuesday,,
+T014,test,plain,How many trees have a godparent?,26,640,640,,
+T015,test,plain,What share of the street trees died when nobody looked after them?,26,13 percent,13,,
+T016,test,plain,How many bus stops have a digital noticeboard?,28,Ten,10,,
+T017,test,plain,What are the running costs of the digital noticeboards?,28,"6,000 euros a year",6000,,
+T018,test,plain,How much did each rain garden in Mill Street cost?,30,"16,000 euros",16000,,
+T019,test,plain,How many parking spaces were turned into rain gardens in Mill Street?,30,Seven,7,,
+T020,test,plain,How much are the students in the homework club paid?,32,14 euros an hour,14,,
+T021,test,plain,How many children come to the homework club on an average afternoon?,32,35,35,,
+T022,test,plain,How much did the night wardens cost?,34,"62,000 euros",62000,,
+T023,test,plain,In how many cases did the night wardens call the police?,34,41,41,,
+T024,test,plain,How much did the town lose in fares on the free bus Saturdays?,36,"88,000 euros",88000,,
+T025,test,plain,How many solar panels are on the roof of the bus depot?,40,"1,240",1240,,
+T026,test,plain,What return do members of the solar cooperative get?,40,3 percent,3,,
+T027,test,plain,How much food did the community fridge save in its first year?,42,About 9 tonnes,9,,
+T028,test,plain,When do the lamps on the river path switch off?,44,1 in the morning,1 in the morning|1 ?am|1 a\.m|0?1:00,,
+T029,test,plain,How many times were the translation tablets used in six months?,45,"1,750",1750,,
+T030,test,plain,How many reports came in through the pothole app in its first year?,46,"5,200",5200,,
+T031,test,plain,How much does a desk in the shared office at Ried cost per day?,47,12 euros,12,,
+T032,test,plain,How many cool rooms open on hot days?,48,Nine,9,,
+T033,test,plain,How many people a day use the shuttle on call in the northern villages?,9,58,58,,
+T034,test,plain,How long before the ride must the shuttle on call be booked?,9,45 minutes,45,,
+T035,test,plain,"What share of the children come to the school streets on foot, by bike or by scooter?",38,71 percent,71,,
+T036,test,plain,How many items did the library van issue in a year?,18,"16,500",16500,,
+T037,test,plain,How many members does the solar cooperative have?,40,380,380,,
+T038,test,plain,How quickly are dangerous potholes filled?,46,Within three days,3 days,,
+T039,test,plain,On how many days were the cool rooms open this summer?,48,17,17,,
+T040,test,plain,Who washes the reusable cups?,24 3,The Kornhaus workshop,kornhaus,,
+T041,test,reworded,Why are the lawns never cut after dark?,17,Because of the hedgehogs,hedgehog,,
+T042,test,reworded,Which animal damaged the cable of the photovoltaic system?,40,A marten,marten,,
+T043,test,reworded,What made the autumn round of the mobile library late?,18,It failed its inspection because of rust,rust|inspection,,
+T044,test,reworded,Where can I drop off leftover groceries for others?,42,In the passage beside the adult education centre,adult education,,
+T045,test,reworded,How do pensioners find the places to escape the heat?,48,By following blue footprints on the pavement,footprint,,
+T046,test,reworded,What was the reason the coworking space took so long to get going?,47,"The internet connection, a fibre cable",internet|fibre|fiber,,
+T047,test,reworded,Who looks after the gadgets in the stream now?,29,The anglers' club,angler|fishing,,
+T048,test,reworded,Where do volunteers fix broken household appliances?,4,At the fire station,fire|engine hall,,
+T049,test,reworded,How many kids earned a swimming certificate?,20,131,131,,
+T050,test,reworded,By how much did noise complaints to the police drop once patrols started?,34,By a quarter,quarter|25,,
+T051,test,reworded,What do interpreters still have to be fetched for?,45,Legal terms,legal,,
+T052,test,reworded,Why can't one shop join the offer for autistic customers?,25,Its music is controlled from outside,music|outside,,
+T053,test,reworded,Which fuel replaced gas for warming the swimming bath?,23,Wood chips,wood,,
+T054,test,reworded,How did the road cope with the cloudburst in April?,30,It stayed dry,dry,,
+T055,test,reworded,How many passengers fit into the on-demand vehicle at once?,9,Eight,8,,
+T056,test,reworded,What annoyed other visitors about the pupils doing their schoolwork?,32,The noise,nois|loud,,
+T057,test,reworded,How long did ordinary road damage take to mend in the past?,46,Ten weeks,10 weeks,,
+T058,test,reworded,Why isn't the riverside walkway lit normally?,44,Because of the bats,\bbats?\b,,
+T059,test,reworded,What do the young people who patrol the bars usually study?,34,Social work,social work,,
+T060,test,reworded,What should the other school do before it swaps its boiler like Linden did?,27,Insulate the roof,insulat,,
+T061,test,changed,How many riders does the night bus have on an average night?,19,338,338,1,412
+T062,test,changed,What does each night bus ride cost the town?,19,11.90 euros,11\.90?,1,9\.80?
+T063,test,changed,At what time does the central library open on Sundays?,21,12 noon,12|noon,2,10
+T064,test,changed,What is the deposit for the reusable cup?,24,2 euros,2,3,1
+T065,test,changed,How many cafés take part in the reusable cup scheme?,24,31,31,3,14
+T066,test,changed,How much less does Linden School pay for heating since it got the heat pump?,27,26 percent,26,5,38
+T067,test,changed,What did the conversion to a heat pump at Linden School cost?,27,"455,000 euros",455000,5,410000
+T068,test,changed,How many flood sensors are there on the Alb brook?,29,15,15,6,9
+T069,test,changed,How much warning time do the flood sensors give?,29,90 minutes,90,6,50
+T070,test,changed,What does a school lunch cost at Kestner School?,31,4.60 euros,4\.60?,7,4\.20?
+T071,test,changed,How much food is left over per child at Kestner School?,31,45 grams,45,7,70
+T072,test,changed,How many parking bays for e-scooters are there?,33,40,40,8,22
+T073,test,changed,What is the fine when an e-scooter blocks the pavement?,33,25 euros,25,8,15
+T074,test,changed,How many people living alone receive a morning call?,35,121,121,10,64
+T075,test,changed,To what level are the street lights turned down at night?,37,50 percent,50,11,30
+T076,test,changed,How much electricity does dimming the street lights save in a year?,37,84 megawatt hours,84,11,120
+T077,test,changed,How often does the parking app show the right state?,39,81 percent of cases,81,12,94
+T078,test,changed,How long can you borrow a cargo bike for free?,41,The first two hours,2,13,3
+T079,test,changed,How long do people wait for an appointment at the citizens' office?,43,6 days,6,14,4
+T080,test,changed,How many people fail to turn up for their appointment at the citizens' office?,43,7 percent,7,14,12
+T081,test,absent,What did it cost to set up the drinking fountains?,,,,,
+T082,test,absent,How much does one robot mower cost?,,,,,
+T083,test,absent,How many drivers does the night bus have?,,,,,
+T084,test,absent,What phone number do I ring to book the shuttle on call?,,,,,
+T085,test,absent,How much rent does the physiotherapist in the old station pay?,,,,,
+T086,test,absent,Which company fitted the solar panels on the depot?,,,,,
+T087,test,absent,How old is the indoor pool?,,,,,
+T088,test,absent,What do the cooks at Kestner School earn?,,,,,
+T089,test,absent,How many people have installed the pothole app?,,,,,
+T090,test,absent,What did the translation tablets cost?,,,,,
+T091,test,absent,How many children in Drostheim go to primary school?,,,,,
+T092,test,absent,Which supermarket chain started the quiet hour?,,,,,
+T093,test,absent,How many accidents have there been with the cargo bikes?,,,,,
+T094,test,absent,How much water does a street tree need per week?,,,,,
+T095,test,absent,On what date will the second community fridge open?,,,,,
+T096,test,absent,How many bats live along the river?,,,,,
+T097,test,absent,How long is the river path?,,,,,
+T098,test,absent,What did it cost to buy the digital noticeboards?,,,,,
+T099,test,absent,How much do the night wardens earn per hour?,,,,,
+T100,test,absent,How many people live in Drostheim?,,,,,
+P001,practice,plain,How many volunteers take part in the repair café?,4,Eleven,11,,
+P002,practice,plain,What does a diesel bus cost?,15,"280,000 euros",280000,,
+P003,practice,plain,How many stops does the library van visit?,18,Eleven,11,,
+P004,practice,plain,Where was one of the robot mowers thrown?,17,Into the pond,pond,,
+P005,practice,plain,How many people a day came to the cool rooms?,48,About 210,210,,
+P006,practice,plain,How much electricity did the solar roof produce in its first year?,40,455 megawatt hours,455,,
+P007,practice,plain,By how much did passenger numbers rise on the free bus Saturdays?,36,47 percent,47,,
+P008,practice,plain,How many desks can be rented in the old station at Ried?,47,16,16,,
+P009,practice,plain,How many conversations did the night wardens have?,34,"2,300",2300,,
+P010,practice,plain,How many names were on the waiting list for the swimming courses?,20,90,90,,
+P011,practice,reworded,Which creature set off the siren by mistake?,29,A cow,\bcow,,
+P012,practice,reworded,What is done with the burnt remains from the pool's boiler?,23,They go to a cement works,cement,,
+P013,practice,reworded,Which spot is most popular for renting a bike with a box?,41,The market hall,market hall,,
+P014,practice,reworded,Why do clerks with the interpreting device want something over their ears?,45,The hall is loud,loud|nois,,
+P015,practice,reworded,Who shares the bill for the evening patrols with the town?,34,The bars,\bbars?\b,,
+P016,practice,changed,Which firm runs the app for parking spaces?,39,Parkline,parkline,12,civitech
+P017,practice,changed,How many cargo bikes can be borrowed?,41,20,20,13,12
+P018,practice,changed,From what time are the street lights turned down?,37,Midnight,midnight|12|0?0:00,11,11|23
+P019,practice,changed,How many volunteers make the morning calls?,35,43,43,10,18
+P020,practice,absent,How many pupils does Linden School have?,,,,,
+P021,practice,absent,What does it cost to run the cool rooms?,,,,,
+P022,practice,absent,How much did the library van cost to buy?,,,,,
+P023,practice,absent,What is the name of the man who sent in 312 pothole reports?,,,,,
+P024,practice,absent,How many decibels does the heat pump make?,,,,,
