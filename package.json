@@ -1,0 +1,19 @@
+{
+  "name": "decision-lab",
+  "version": "0.1.0",
+  "description": "Turn an AI feature idea into go, revise or stop, by testing it against the simple way.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Bhavesh Jain",
+  "repository": "github:bhav1212/decision-lab",
+  "homepage": "https://bhaveshjain.com/projects#decision-lab",
+  "exports": "./src/decide.js",
+  "bin": { "decision-lab": "src/cli.js" },
+  "files": ["src"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "score": "node ideas/report-assistant/score.js",
+    "demo": "node scripts/build-demo.js"
+  }
+}

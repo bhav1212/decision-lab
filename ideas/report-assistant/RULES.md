@@ -1,6 +1,6 @@
 # Rules for the report assistant
 
-Written on 26 December 2026, before any model had seen a question.
+Written on 26 December 2026, before any model had seen a question. The part on practice was added before the test.
 
 ## The idea
 
@@ -34,7 +34,9 @@ The assistant is built if, on the 100 test questions, it
 
 ## The questions
 
-100 for the test, 24 more for practice. Prompts and code are settled with the practice questions only. Then the test questions are run once per model and search.
+100 for the test, 24 more for practice. Prompts and code are settled with the practice questions only. Then the test questions are run once per model and search. Where the perfect search shows the same three reports in the same order as the search box, the answer isn't asked for twice.
+
+Practice changed one thing: the models now write their answer first and then say whether they found it. The other way round, the small model said "not found" and gave the right answer in the same breath.
 
 | Kind | Test | Practice |
 | --- | ---: | ---: |
