@@ -1,0 +1,1301 @@
+item,option,outcome,seconds,cents,wait,words
+T001,search box,right,29.5,0,0,117
+T002,search box,right,29.24,0,0,116
+T003,search box,right,29.24,0,0,116
+T004,search box,right,27.98,0,0,111
+T005,search box,right,27.98,0,0,111
+T006,search box,right,28.24,0,0,112
+T007,search box,right,26.72,0,0,106
+T008,search box,right,26.72,0,0,106
+T009,search box,right,28.24,0,0,112
+T010,search box,right,27.98,0,0,111
+T011,search box,right,29.24,0,0,116
+T012,search box,right,29.24,0,0,116
+T013,search box,right,31.01,0,0,123
+T014,search box,right,27.73,0,0,110
+T015,search box,right,27.73,0,0,110
+T016,search box,right,28.99,0,0,115
+T017,search box,right,28.99,0,0,115
+T018,search box,right,27.98,0,0,111
+T019,search box,right,27.98,0,0,111
+T020,search box,right,27.48,0,0,109
+T021,search box,right,27.48,0,0,109
+T022,search box,right,27.98,0,0,111
+T023,search box,right,27.98,0,0,111
+T024,search box,right,27.23,0,0,108
+T025,search box,right,28.24,0,0,112
+T026,search box,right,28.24,0,0,112
+T027,search box,right,28.24,0,0,112
+T028,search box,right,28.49,0,0,113
+T029,search box,right,27.98,0,0,111
+T030,search box,right,28.74,0,0,114
+T031,search box,right,28.24,0,0,112
+T032,search box,right,27.73,0,0,110
+T033,search box,right,29.75,0,0,118
+T034,search box,right,29.75,0,0,118
+T035,search box,right,27.23,0,0,108
+T036,search box,right,26.72,0,0,106
+T037,search box,right,28.24,0,0,112
+T038,search box,right,28.74,0,0,114
+T039,search box,right,27.73,0,0,110
+T040,search box,right,27.23,0,0,108
+T041,search box,right,28.24,0,0,112
+T042,search box,right,28.24,0,0,112
+T043,search box,right,26.72,0,0,106
+T044,search box,none,81.43,0,0,323
+T045,search box,right,27.73,0,0,110
+T046,search box,none,84.2,0,0,334
+T047,search box,none,83.19,0,0,330
+T048,search box,none,85.97,0,0,341
+T049,search box,right,28.24,0,0,112
+T050,search box,right,27.98,0,0,111
+T051,search box,right,27.98,0,0,111
+T052,search box,right,31.01,0,0,123
+T053,search box,right,57.98,0,0,230
+T054,search box,right,27.98,0,0,111
+T055,search box,none,82.18,0,0,326
+T056,search box,right,27.48,0,0,109
+T057,search box,none,83.19,0,0,330
+T058,search box,right,84.71,0,0,336
+T059,search box,right,27.98,0,0,111
+T060,search box,right,83.7,0,0,332
+T061,search box,right,57.48,0,0,228
+T062,search box,right,26.47,0,0,105
+T063,search box,right,26.72,0,0,106
+T064,search box,right,27.23,0,0,108
+T065,search box,right,54.71,0,0,217
+T066,search box,right,27.73,0,0,110
+T067,search box,right,56.47,0,0,224
+T068,search box,right,54.2,0,0,215
+T069,search box,right,54.2,0,0,215
+T070,search box,right,54.2,0,0,215
+T071,search box,right,27.73,0,0,110
+T072,search box,right,55.97,0,0,222
+T073,search box,right,55.97,0,0,222
+T074,search box,right,57.23,0,0,227
+T075,search box,right,26.97,0,0,107
+T076,search box,right,54.45,0,0,216
+T077,search box,right,28.74,0,0,114
+T078,search box,right,53.95,0,0,214
+T079,search box,right,25.97,0,0,103
+T080,search box,right,25.97,0,0,103
+T081,search box,right,82.94,0,0,329
+T082,search box,right,83.95,0,0,333
+T083,search box,right,87.23,0,0,346
+T084,search box,right,86.97,0,0,345
+T085,search box,right,86.97,0,0,345
+T086,search box,right,83.7,0,0,332
+T087,search box,right,84.45,0,0,335
+T088,search box,right,82.94,0,0,329
+T089,search box,right,84.45,0,0,335
+T090,search box,right,83.7,0,0,332
+T091,search box,right,83.19,0,0,330
+T092,search box,right,85.71,0,0,340
+T093,search box,right,80.92,0,0,321
+T094,search box,right,85.46,0,0,339
+T095,search box,right,82.69,0,0,328
+T096,search box,right,83.95,0,0,333
+T097,search box,right,89.24,0,0,354
+T098,search box,right,82.69,0,0,328
+T099,search box,right,84.2,0,0,334
+T100,search box,right,84.96,0,0,337
+T001,"2B, perfect search",right,7.4,0.01703,4.379,12
+T001,"2B, perfect search, checked",right,36.9,0.01703,4.379,129
+T002,"2B, perfect search",right,4.45,0.01534,3.945,2
+T002,"2B, perfect search, checked",right,33.69,0.01534,3.945,118
+T003,"2B, perfect search",right,6.05,0.01766,4.54,6
+T003,"2B, perfect search, checked",right,35.3,0.01766,4.54,122
+T004,"2B, perfect search",right,4.44,0.01532,3.94,2
+T004,"2B, perfect search, checked",right,32.43,0.01532,3.94,113
+T005,"2B, perfect search",right,6.94,0.01619,4.164,11
+T005,"2B, perfect search, checked",right,34.92,0.01619,4.164,122
+T006,"2B, perfect search",right,4.65,0.01417,3.644,4
+T006,"2B, perfect search, checked",right,32.89,0.01417,3.644,116
+T007,"2B, perfect search",right,3.44,0.01239,3.185,1
+T007,"2B, perfect search, checked",right,30.16,0.01239,3.185,107
+T008,"2B, perfect search",right,5.49,0.01449,3.727,7
+T008,"2B, perfect search, checked",right,32.21,0.01449,3.727,113
+T009,"2B, perfect search",wrong,3.74,0.01356,3.486,1
+T009,"2B, perfect search, checked",right,31.97,0.01356,3.486,113
+T010,"2B, perfect search",right,4.05,0.01381,3.55,2
+T010,"2B, perfect search, checked",right,32.04,0.01381,3.55,113
+T011,"2B, perfect search",right,4.13,0.01412,3.63,2
+T011,"2B, perfect search, checked",right,33.38,0.01412,3.63,118
+T012,"2B, perfect search",right,4.06,0.01381,3.551,2
+T012,"2B, perfect search, checked",right,33.3,0.01381,3.551,118
+T013,"2B, perfect search",right,9.36,0.01778,4.573,19
+T013,"2B, perfect search, checked",right,40.37,0.01778,4.573,142
+T014,"2B, perfect search",right,3.91,0.01422,3.656,1
+T014,"2B, perfect search, checked",right,31.64,0.01422,3.656,111
+T015,"2B, perfect search",right,4.07,0.01386,3.564,2
+T015,"2B, perfect search, checked",right,31.8,0.01386,3.564,112
+T016,"2B, perfect search",right,3.02,0.01078,2.771,1
+T016,"2B, perfect search, checked",right,32.01,0.01078,2.771,116
+T017,"2B, perfect search",right,7.65,0.01799,4.625,12
+T017,"2B, perfect search, checked",right,36.64,0.01799,4.625,127
+T018,"2B, perfect search",right,4.56,0.01479,3.803,3
+T018,"2B, perfect search, checked",right,32.54,0.01479,3.803,114
+T019,"2B, perfect search",right,6.8,0.01566,4.028,11
+T019,"2B, perfect search, checked",right,34.78,0.01566,4.028,122
+T020,"2B, perfect search",right,7.43,0.01713,4.405,12
+T020,"2B, perfect search, checked",right,34.91,0.01713,4.405,121
+T021,"2B, perfect search",right,4.65,0.01709,4.395,1
+T021,"2B, perfect search, checked",right,32.13,0.01709,4.395,110
+T022,"2B, perfect search",right,5.62,0.01596,4.103,6
+T022,"2B, perfect search, checked",right,33.6,0.01596,4.103,117
+T023,"2B, perfect search",right,3.83,0.01391,3.577,1
+T023,"2B, perfect search, checked",right,31.81,0.01391,3.577,112
+T024,"2B, perfect search",right,7.42,0.01707,4.39,12
+T024,"2B, perfect search, checked",right,34.64,0.01707,4.39,120
+T025,"2B, perfect search",right,3.96,0.01441,3.706,1
+T025,"2B, perfect search, checked",right,32.19,0.01441,3.706,113
+T026,"2B, perfect search",right,7.34,0.01678,4.314,12
+T026,"2B, perfect search, checked",right,35.57,0.01678,4.314,124
+T027,"2B, perfect search",right,3.94,0.01337,3.439,2
+T027,"2B, perfect search, checked",right,32.18,0.01337,3.439,114
+T028,"2B, perfect search",right,7.24,0.01543,3.967,13
+T028,"2B, perfect search, checked",right,35.73,0.01543,3.967,126
+T029,"2B, perfect search",right,4.25,0.01458,3.75,2
+T029,"2B, perfect search, checked",right,32.24,0.01458,3.75,113
+T030,"2B, perfect search",right,4.12,0.01505,3.871,1
+T030,"2B, perfect search, checked",right,32.86,0.01505,3.871,115
+T031,"2B, perfect search",right,5.33,0.01876,4.825,2
+T031,"2B, perfect search, checked",right,33.56,0.01876,4.825,114
+T032,"2B, perfect search",right,5.87,0.01597,4.106,7
+T032,"2B, perfect search, checked",right,33.6,0.01597,4.106,117
+T033,"2B, perfect search",right,4.7,0.0173,4.448,1
+T033,"2B, perfect search, checked",right,34.45,0.0173,4.448,119
+T034,"2B, perfect search",right,6.61,0.01886,4.849,7
+T034,"2B, perfect search, checked",right,36.36,0.01886,4.849,125
+T035,"2B, perfect search",right,9.26,0.02326,5.981,13
+T035,"2B, perfect search, checked",right,36.49,0.02326,5.981,121
+T036,"2B, perfect search",right,4.82,0.01775,4.564,1
+T036,"2B, perfect search, checked",right,31.54,0.01775,4.564,107
+T037,"2B, perfect search",right,6.01,0.0175,4.5,6
+T037,"2B, perfect search, checked",right,34.25,0.0175,4.5,118
+T038,"2B, perfect search",right,5.96,0.01633,4.199,7
+T038,"2B, perfect search, checked",right,34.7,0.01633,4.199,121
+T039,"2B, perfect search",right,4.34,0.01493,3.839,2
+T039,"2B, perfect search, checked",right,32.07,0.01493,3.839,112
+T040,"2B, perfect search",right,6.29,0.01663,4.275,8
+T040,"2B, perfect search, checked",right,33.52,0.01663,4.275,116
+T041,"2B, perfect search",right,7.83,0.01771,4.553,13
+T041,"2B, perfect search, checked",right,36.07,0.01771,4.553,125
+T042,"2B, perfect search",right,4.05,0.0138,3.549,2
+T042,"2B, perfect search, checked",right,32.29,0.0138,3.549,114
+T043,"2B, perfect search",right,6.26,0.01552,3.991,9
+T043,"2B, perfect search, checked",right,32.98,0.01552,3.991,115
+T044,"2B, perfect search",right,12.94,0.02091,5.378,30
+T044,"2B, perfect search, checked",right,41.18,0.02091,5.378,142
+T045,"2B, perfect search",none,5.79,0.01859,4.78,4
+T045,"2B, perfect search, checked",none,5.79,0.01859,4.78,4
+T046,"2B, perfect search",right,5.99,0.01643,4.226,7
+T046,"2B, perfect search, checked",right,34.23,0.01643,4.226,119
+T047,"2B, perfect search",right,8.03,0.02044,5.257,11
+T047,"2B, perfect search, checked",right,33.74,0.02044,5.257,113
+T048,"2B, perfect search",right,7.15,0.01701,4.375,11
+T048,"2B, perfect search, checked",right,36.64,0.01701,4.375,128
+T049,"2B, perfect search",right,4.8,0.01767,4.545,1
+T049,"2B, perfect search, checked",right,33.03,0.01767,4.545,113
+T050,"2B, perfect search",right,8,0.0213,5.478,10
+T050,"2B, perfect search, checked",right,35.98,0.0213,5.478,121
+T051,"2B, perfect search",right,6.29,0.01662,4.273,8
+T051,"2B, perfect search, checked",right,34.27,0.01662,4.273,119
+T052,"2B, perfect search",right,8.73,0.01727,4.442,17
+T052,"2B, perfect search, checked",right,39.74,0.01727,4.442,140
+T053,"2B, perfect search",right,4.45,0.01535,3.946,2
+T053,"2B, perfect search, checked",right,33.69,0.01535,3.946,118
+T054,"2B, perfect search",right,11.72,0.02009,5.165,26
+T054,"2B, perfect search, checked",right,39.7,0.02009,5.165,137
+T055,"2B, perfect search",right,3.27,0.01172,3.013,1
+T055,"2B, perfect search, checked",right,33.01,0.01172,3.013,119
+T056,"2B, perfect search",right,4.74,0.01453,3.736,4
+T056,"2B, perfect search, checked",right,32.22,0.01453,3.736,113
+T057,"2B, perfect search",wrong,6.94,0.01622,4.171,11
+T057,"2B, perfect search, checked",right,35.68,0.01622,4.171,125
+T058,"2B, perfect search",right,9.29,0.01752,4.505,19
+T058,"2B, perfect search, checked",right,37.78,0.01752,4.505,132
+T059,"2B, perfect search",right,5.44,0.01526,3.923,6
+T059,"2B, perfect search, checked",right,33.42,0.01526,3.923,117
+T060,"2B, perfect search",right,7.74,0.01734,4.458,13
+T060,"2B, perfect search, checked",right,35.47,0.01734,4.458,123
+T061,"2B, perfect search",right,7.01,0.01647,4.236,11
+T061,"2B, perfect search, checked",right,33.48,0.01647,4.236,116
+T062,"2B, perfect search",right,8.37,0.02079,5.345,12
+T062,"2B, perfect search, checked",right,34.84,0.02079,5.345,117
+T063,"2B, perfect search",right,7.6,0.0168,4.319,13
+T063,"2B, perfect search, checked",right,34.32,0.0168,4.319,119
+T064,"2B, perfect search",right,5.94,0.01819,4.678,5
+T064,"2B, perfect search, checked",right,33.17,0.01819,4.678,113
+T065,"2B, perfect search",wrong,6.29,0.01563,4.019,9
+T065,"2B, perfect search, checked",wrong,33.77,0.01563,4.019,118
+T066,"2B, perfect search",right,14.93,0.02865,7.367,30
+T066,"2B, perfect search, checked",right,42.66,0.02865,7.367,140
+T067,"2B, perfect search",right,6.56,0.01669,4.291,9
+T067,"2B, perfect search, checked",right,34.29,0.01669,4.291,119
+T068,"2B, perfect search",right,6.44,0.0162,4.167,9
+T068,"2B, perfect search, checked",right,32.15,0.0162,4.167,111
+T069,"2B, perfect search",right,5.69,0.01526,3.925,7
+T069,"2B, perfect search, checked",right,31.4,0.01526,3.925,109
+T070,"2B, perfect search",wrong,6.66,0.01708,4.391,9
+T070,"2B, perfect search, checked",wrong,33.13,0.01708,4.391,114
+T071,"2B, perfect search",right,6.05,0.01764,4.537,6
+T071,"2B, perfect search, checked",right,33.78,0.01764,4.537,116
+T072,"2B, perfect search",wrong,5.51,0.01457,3.746,7
+T072,"2B, perfect search, checked",wrong,34.75,0.01457,3.746,123
+T073,"2B, perfect search",right,5.1,0.01492,3.837,5
+T073,"2B, perfect search, checked",right,31.82,0.01492,3.837,111
+T074,"2B, perfect search",wrong,6.19,0.01623,4.174,8
+T074,"2B, perfect search, checked",wrong,35.94,0.01623,4.174,126
+T075,"2B, perfect search",wrong,10.65,0.02378,6.114,18
+T075,"2B, perfect search, checked",wrong,38.13,0.02378,6.114,127
+T076,"2B, perfect search",wrong,4.57,0.01482,3.81,3
+T076,"2B, perfect search, checked",wrong,32.05,0.01482,3.81,112
+T077,"2B, perfect search",none,7.23,0.02421,6.225,4
+T077,"2B, perfect search, checked",none,7.23,0.02421,6.225,4
+T078,"2B, perfect search",wrong,7.46,0.01625,4.178,13
+T078,"2B, perfect search, checked",wrong,34.43,0.01625,4.178,120
+T079,"2B, perfect search",right,8.28,0.0214,5.502,11
+T079,"2B, perfect search, checked",right,34.24,0.0214,5.502,114
+T080,"2B, perfect search",right,8.48,0.02023,5.203,13
+T080,"2B, perfect search, checked",right,34.45,0.02023,5.203,116
+T081,"2B, perfect search",right,6.04,0.01956,5.029,4
+T081,"2B, perfect search, checked",right,6.04,0.01956,5.029,4
+T082,"2B, perfect search",right,4.91,0.01516,3.898,4
+T082,"2B, perfect search, checked",right,4.91,0.01516,3.898,4
+T083,"2B, perfect search",right,4.86,0.01498,3.851,4
+T083,"2B, perfect search, checked",right,4.86,0.01498,3.851,4
+T084,"2B, perfect search",wrong,8.45,0.01718,4.417,16
+T084,"2B, perfect search, checked",right,38.2,0.01718,4.417,134
+T085,"2B, perfect search",right,4.82,0.01481,3.809,4
+T085,"2B, perfect search, checked",right,4.82,0.01481,3.809,4
+T086,"2B, perfect search",right,5.46,0.01731,4.45,4
+T086,"2B, perfect search, checked",right,5.46,0.01731,4.45,4
+T087,"2B, perfect search",right,4.64,0.01412,3.63,4
+T087,"2B, perfect search, checked",right,4.64,0.01412,3.63,4
+T088,"2B, perfect search",right,4.72,0.01445,3.716,4
+T088,"2B, perfect search, checked",right,4.72,0.01445,3.716,4
+T089,"2B, perfect search",right,5.32,0.01676,4.31,4
+T089,"2B, perfect search, checked",right,5.32,0.01676,4.31,4
+T090,"2B, perfect search",right,4.8,0.01473,3.789,4
+T090,"2B, perfect search, checked",right,4.8,0.01473,3.789,4
+T091,"2B, perfect search",right,4.79,0.01471,3.782,4
+T091,"2B, perfect search, checked",right,4.79,0.01471,3.782,4
+T092,"2B, perfect search",right,6.3,0.02059,5.295,4
+T092,"2B, perfect search, checked",right,6.3,0.02059,5.295,4
+T093,"2B, perfect search",right,5.97,0.01931,4.965,4
+T093,"2B, perfect search, checked",right,5.97,0.01931,4.965,4
+T094,"2B, perfect search",right,5.71,0.01828,4.7,4
+T094,"2B, perfect search, checked",right,5.71,0.01828,4.7,4
+T095,"2B, perfect search",right,5.63,0.01798,4.624,4
+T095,"2B, perfect search, checked",right,5.63,0.01798,4.624,4
+T096,"2B, perfect search",right,5.12,0.016,4.115,4
+T096,"2B, perfect search, checked",right,5.12,0.016,4.115,4
+T097,"2B, perfect search",right,4.82,0.01481,3.808,4
+T097,"2B, perfect search, checked",right,4.82,0.01481,3.808,4
+T098,"2B, perfect search",right,4.84,0.01491,3.833,4
+T098,"2B, perfect search, checked",right,4.84,0.01491,3.833,4
+T099,"2B, perfect search",right,4.97,0.01542,3.964,4
+T099,"2B, perfect search, checked",right,4.97,0.01542,3.964,4
+T100,"2B, perfect search",right,4.89,0.01509,3.881,4
+T100,"2B, perfect search, checked",right,4.89,0.01509,3.881,4
+T001,2B,right,7.4,0.01703,4.379,12
+T001,"2B, checked",right,36.9,0.01703,4.379,129
+T002,2B,right,4.45,0.01534,3.945,2
+T002,"2B, checked",right,33.69,0.01534,3.945,118
+T003,2B,right,6.05,0.01766,4.54,6
+T003,"2B, checked",right,35.3,0.01766,4.54,122
+T004,2B,right,4.44,0.01532,3.94,2
+T004,"2B, checked",right,32.43,0.01532,3.94,113
+T005,2B,right,6.94,0.01619,4.164,11
+T005,"2B, checked",right,34.92,0.01619,4.164,122
+T006,2B,right,4.65,0.01417,3.644,4
+T006,"2B, checked",right,32.89,0.01417,3.644,116
+T007,2B,right,3.44,0.01239,3.185,1
+T007,"2B, checked",right,30.16,0.01239,3.185,107
+T008,2B,right,5.49,0.01449,3.727,7
+T008,"2B, checked",right,32.21,0.01449,3.727,113
+T009,2B,wrong,3.74,0.01356,3.486,1
+T009,"2B, checked",right,31.97,0.01356,3.486,113
+T010,2B,right,4.05,0.01381,3.55,2
+T010,"2B, checked",right,32.04,0.01381,3.55,113
+T011,2B,right,4.13,0.01412,3.63,2
+T011,"2B, checked",right,33.38,0.01412,3.63,118
+T012,2B,right,4.06,0.01381,3.551,2
+T012,"2B, checked",right,33.3,0.01381,3.551,118
+T013,2B,right,9.36,0.01778,4.573,19
+T013,"2B, checked",right,40.37,0.01778,4.573,142
+T014,2B,right,3.91,0.01422,3.656,1
+T014,"2B, checked",right,31.64,0.01422,3.656,111
+T015,2B,right,4.07,0.01386,3.564,2
+T015,"2B, checked",right,31.8,0.01386,3.564,112
+T016,2B,right,3.02,0.01078,2.771,1
+T016,"2B, checked",right,32.01,0.01078,2.771,116
+T017,2B,right,7.65,0.01799,4.625,12
+T017,"2B, checked",right,36.64,0.01799,4.625,127
+T018,2B,right,4.56,0.01479,3.803,3
+T018,"2B, checked",right,32.54,0.01479,3.803,114
+T019,2B,right,6.8,0.01566,4.028,11
+T019,"2B, checked",right,34.78,0.01566,4.028,122
+T020,2B,right,7.43,0.01713,4.405,12
+T020,"2B, checked",right,34.91,0.01713,4.405,121
+T021,2B,right,4.65,0.01709,4.395,1
+T021,"2B, checked",right,32.13,0.01709,4.395,110
+T022,2B,right,5.62,0.01596,4.103,6
+T022,"2B, checked",right,33.6,0.01596,4.103,117
+T023,2B,right,3.83,0.01391,3.577,1
+T023,"2B, checked",right,31.81,0.01391,3.577,112
+T024,2B,right,7.42,0.01707,4.39,12
+T024,"2B, checked",right,34.64,0.01707,4.39,120
+T025,2B,right,3.96,0.01441,3.706,1
+T025,"2B, checked",right,32.19,0.01441,3.706,113
+T026,2B,right,7.34,0.01678,4.314,12
+T026,"2B, checked",right,35.57,0.01678,4.314,124
+T027,2B,right,3.94,0.01337,3.439,2
+T027,"2B, checked",right,32.18,0.01337,3.439,114
+T028,2B,right,7.24,0.01543,3.967,13
+T028,"2B, checked",right,35.73,0.01543,3.967,126
+T029,2B,right,4.25,0.01458,3.75,2
+T029,"2B, checked",right,32.24,0.01458,3.75,113
+T030,2B,right,4.12,0.01505,3.871,1
+T030,"2B, checked",right,32.86,0.01505,3.871,115
+T031,2B,right,5.33,0.01876,4.825,2
+T031,"2B, checked",right,33.56,0.01876,4.825,114
+T032,2B,right,5.87,0.01597,4.106,7
+T032,"2B, checked",right,33.6,0.01597,4.106,117
+T033,2B,right,4.7,0.0173,4.448,1
+T033,"2B, checked",right,34.45,0.0173,4.448,119
+T034,2B,right,6.61,0.01886,4.849,7
+T034,"2B, checked",right,36.36,0.01886,4.849,125
+T035,2B,right,9.26,0.02326,5.981,13
+T035,"2B, checked",right,36.49,0.02326,5.981,121
+T036,2B,right,4.82,0.01775,4.564,1
+T036,"2B, checked",right,31.54,0.01775,4.564,107
+T037,2B,right,6.01,0.0175,4.5,6
+T037,"2B, checked",right,34.25,0.0175,4.5,118
+T038,2B,right,5.96,0.01633,4.199,7
+T038,"2B, checked",right,34.7,0.01633,4.199,121
+T039,2B,right,4.34,0.01493,3.839,2
+T039,"2B, checked",right,32.07,0.01493,3.839,112
+T040,2B,right,6.29,0.01663,4.275,8
+T040,"2B, checked",right,33.52,0.01663,4.275,116
+T041,2B,right,7.83,0.01771,4.553,13
+T041,"2B, checked",right,36.07,0.01771,4.553,125
+T042,2B,right,4.05,0.0138,3.549,2
+T042,"2B, checked",right,32.29,0.0138,3.549,114
+T043,2B,right,6.26,0.01552,3.991,9
+T043,"2B, checked",right,32.98,0.01552,3.991,115
+T044,2B,none,4.91,0.01517,3.902,4
+T044,"2B, checked",none,4.91,0.01517,3.902,4
+T045,2B,none,5.79,0.01859,4.78,4
+T045,"2B, checked",none,5.79,0.01859,4.78,4
+T046,2B,none,4.93,0.01524,3.919,4
+T046,"2B, checked",none,4.93,0.01524,3.919,4
+T047,2B,none,5.35,0.01687,4.338,4
+T047,"2B, checked",none,5.35,0.01687,4.338,4
+T048,2B,none,5.98,0.01935,4.975,4
+T048,"2B, checked",none,5.98,0.01935,4.975,4
+T049,2B,right,4.8,0.01767,4.545,1
+T049,"2B, checked",right,33.03,0.01767,4.545,113
+T050,2B,right,8,0.0213,5.478,10
+T050,"2B, checked",right,35.98,0.0213,5.478,121
+T051,2B,right,6.29,0.01662,4.273,8
+T051,"2B, checked",right,34.27,0.01662,4.273,119
+T052,2B,right,8.73,0.01727,4.442,17
+T052,"2B, checked",right,39.74,0.01727,4.442,140
+T053,2B,right,4.62,0.01599,4.112,2
+T053,"2B, checked",right,33.86,0.01599,4.112,118
+T054,2B,right,11.72,0.02009,5.165,26
+T054,"2B, checked",right,39.7,0.02009,5.165,137
+T055,2B,none,4.8,0.01475,3.793,4
+T055,"2B, checked",none,4.8,0.01475,3.793,4
+T056,2B,right,4.74,0.01453,3.736,4
+T056,"2B, checked",right,32.22,0.01453,3.736,113
+T057,2B,none,4.99,0.01547,3.977,4
+T057,"2B, checked",none,4.99,0.01547,3.977,4
+T058,2B,right,9.97,0.02015,5.181,19
+T058,"2B, checked",right,38.46,0.02015,5.181,132
+T059,2B,right,5.44,0.01526,3.923,6
+T059,"2B, checked",right,33.42,0.01526,3.923,117
+T060,2B,right,7.79,0.01755,4.513,13
+T060,"2B, checked",right,35.52,0.01755,4.513,123
+T061,2B,right,8.06,0.01859,4.781,13
+T061,"2B, checked",right,34.53,0.01859,4.781,118
+T062,2B,right,8.37,0.02079,5.345,12
+T062,"2B, checked",right,34.84,0.02079,5.345,117
+T063,2B,right,7.6,0.0168,4.319,13
+T063,"2B, checked",right,34.32,0.0168,4.319,119
+T064,2B,right,5.94,0.01819,4.678,5
+T064,"2B, checked",right,33.17,0.01819,4.678,113
+T065,2B,right,10.35,0.02554,6.568,15
+T065,"2B, checked",right,37.58,0.02554,6.568,123
+T066,2B,right,14.93,0.02865,7.367,30
+T066,"2B, checked",right,42.66,0.02865,7.367,140
+T067,2B,right,6.23,0.01932,4.968,5
+T067,"2B, checked",right,33.96,0.01932,4.968,115
+T068,2B,right,4.58,0.01683,4.327,1
+T068,"2B, checked",right,30.29,0.01683,4.327,103
+T069,2B,right,6.9,0.019,4.885,8
+T069,"2B, checked",right,32.62,0.019,4.885,110
+T070,2B,right,7.99,0.02223,5.717,9
+T070,"2B, checked",right,35.72,0.02223,5.717,119
+T071,2B,right,6.05,0.01764,4.537,6
+T071,"2B, checked",right,33.78,0.01764,4.537,116
+T072,2B,right,7.59,0.02265,5.823,7
+T072,"2B, checked",right,34.31,0.02265,5.823,113
+T073,2B,right,5.16,0.01812,4.659,2
+T073,"2B, checked",right,31.89,0.01812,4.659,108
+T074,2B,right,5.09,0.01881,4.838,1
+T074,"2B, checked",right,32.57,0.01881,4.838,110
+T075,2B,wrong,10.65,0.02378,6.114,18
+T075,"2B, checked",wrong,38.13,0.02378,6.114,127
+T076,2B,wrong,5.41,0.01809,4.653,3
+T076,"2B, checked",wrong,32.89,0.01809,4.653,112
+T077,2B,none,7.23,0.02421,6.225,4
+T077,"2B, checked",none,7.23,0.02421,6.225,4
+T078,2B,right,9.08,0.01964,5.051,16
+T078,"2B, checked",right,36.06,0.01964,5.051,123
+T079,2B,right,8.28,0.0214,5.502,11
+T079,"2B, checked",right,34.24,0.0214,5.502,114
+T080,2B,right,8.48,0.02023,5.203,13
+T080,"2B, checked",right,34.45,0.02023,5.203,116
+T081,2B,right,6.04,0.01956,5.029,4
+T081,"2B, checked",right,6.04,0.01956,5.029,4
+T082,2B,right,4.91,0.01516,3.898,4
+T082,"2B, checked",right,4.91,0.01516,3.898,4
+T083,2B,right,4.86,0.01498,3.851,4
+T083,"2B, checked",right,4.86,0.01498,3.851,4
+T084,2B,wrong,8.45,0.01718,4.417,16
+T084,"2B, checked",right,38.2,0.01718,4.417,134
+T085,2B,right,4.82,0.01481,3.809,4
+T085,"2B, checked",right,4.82,0.01481,3.809,4
+T086,2B,right,5.46,0.01731,4.45,4
+T086,"2B, checked",right,5.46,0.01731,4.45,4
+T087,2B,right,4.64,0.01412,3.63,4
+T087,"2B, checked",right,4.64,0.01412,3.63,4
+T088,2B,right,4.72,0.01445,3.716,4
+T088,"2B, checked",right,4.72,0.01445,3.716,4
+T089,2B,right,5.32,0.01676,4.31,4
+T089,"2B, checked",right,5.32,0.01676,4.31,4
+T090,2B,right,4.8,0.01473,3.789,4
+T090,"2B, checked",right,4.8,0.01473,3.789,4
+T091,2B,right,4.79,0.01471,3.782,4
+T091,"2B, checked",right,4.79,0.01471,3.782,4
+T092,2B,right,6.3,0.02059,5.295,4
+T092,"2B, checked",right,6.3,0.02059,5.295,4
+T093,2B,right,5.97,0.01931,4.965,4
+T093,"2B, checked",right,5.97,0.01931,4.965,4
+T094,2B,right,5.71,0.01828,4.7,4
+T094,"2B, checked",right,5.71,0.01828,4.7,4
+T095,2B,right,5.63,0.01798,4.624,4
+T095,"2B, checked",right,5.63,0.01798,4.624,4
+T096,2B,right,5.12,0.016,4.115,4
+T096,"2B, checked",right,5.12,0.016,4.115,4
+T097,2B,right,4.82,0.01481,3.808,4
+T097,"2B, checked",right,4.82,0.01481,3.808,4
+T098,2B,right,4.84,0.01491,3.833,4
+T098,"2B, checked",right,4.84,0.01491,3.833,4
+T099,2B,right,4.97,0.01542,3.964,4
+T099,"2B, checked",right,4.97,0.01542,3.964,4
+T100,2B,right,4.89,0.01509,3.881,4
+T100,"2B, checked",right,4.89,0.01509,3.881,4
+T001,"4B, perfect search",wrong,14.93,0.0463,11.906,12
+T001,"4B, perfect search, checked",right,44.43,0.0463,11.906,129
+T002,"4B, perfect search",right,12.27,0.04576,11.768,2
+T002,"4B, perfect search, checked",right,41.52,0.04576,11.768,118
+T003,"4B, perfect search",right,13.25,0.04566,11.742,6
+T003,"4B, perfect search, checked",right,42.5,0.04566,11.742,122
+T004,"4B, perfect search",right,12.01,0.04474,11.505,2
+T004,"4B, perfect search, checked",right,39.99,0.04474,11.505,113
+T005,"4B, perfect search",right,13.27,0.04474,11.504,7
+T005,"4B, perfect search, checked",right,41.25,0.04474,11.504,118
+T006,"4B, perfect search",right,10.59,0.03334,8.572,8
+T006,"4B, perfect search, checked",right,38.82,0.03334,8.572,120
+T007,"4B, perfect search",right,10.54,0.0351,9.026,6
+T007,"4B, perfect search, checked",right,37.26,0.0351,9.026,112
+T008,"4B, perfect search",right,10.49,0.03392,8.721,7
+T008,"4B, perfect search, checked",right,37.21,0.03392,8.721,113
+T009,"4B, perfect search",right,15.23,0.0504,12.959,9
+T009,"4B, perfect search, checked",right,43.46,0.0504,12.959,121
+T010,"4B, perfect search",right,13.37,0.04513,11.605,7
+T010,"4B, perfect search, checked",right,41.35,0.04513,11.605,118
+T011,"4B, perfect search",right,11.93,0.04444,11.428,2
+T011,"4B, perfect search, checked",right,41.18,0.04444,11.428,118
+T012,"4B, perfect search",right,10.82,0.04011,10.313,2
+T012,"4B, perfect search, checked",right,40.06,0.04011,10.313,118
+T013,"4B, perfect search",right,13.19,0.04248,10.923,9
+T013,"4B, perfect search, checked",right,44.2,0.04248,10.923,132
+T014,"4B, perfect search",right,12.98,0.04558,11.72,5
+T014,"4B, perfect search, checked",right,40.71,0.04558,11.72,115
+T015,"4B, perfect search",right,11.81,0.04397,11.306,2
+T015,"4B, perfect search, checked",right,39.54,0.04397,11.306,112
+T016,"4B, perfect search",right,10.71,0.03479,8.947,7
+T016,"4B, perfect search, checked",right,39.7,0.03479,8.947,122
+T017,"4B, perfect search",right,14.42,0.04823,12.402,8
+T017,"4B, perfect search, checked",right,43.41,0.04823,12.402,123
+T018,"4B, perfect search",right,14.56,0.04781,12.294,9
+T018,"4B, perfect search, checked",right,42.55,0.04781,12.294,120
+T019,"4B, perfect search",right,11.86,0.03533,9.084,11
+T019,"4B, perfect search, checked",right,39.84,0.03533,9.084,122
+T020,"4B, perfect search",right,15.67,0.04916,12.64,12
+T020,"4B, perfect search, checked",right,43.14,0.04916,12.64,121
+T021,"4B, perfect search",right,14.86,0.047,12.087,11
+T021,"4B, perfect search, checked",right,42.34,0.047,12.087,120
+T022,"4B, perfect search",wrong,15.14,0.05007,12.876,9
+T022,"4B, perfect search, checked",right,43.13,0.05007,12.876,120
+T023,"4B, perfect search",right,11.56,0.03614,9.294,9
+T023,"4B, perfect search, checked",right,39.55,0.03614,9.294,120
+T024,"4B, perfect search",right,15.68,0.04923,12.658,12
+T024,"4B, perfect search, checked",right,42.91,0.04923,12.658,120
+T025,"4B, perfect search",right,12.2,0.04645,11.945,1
+T025,"4B, perfect search, checked",right,40.43,0.04645,11.945,113
+T026,"4B, perfect search",right,14.26,0.04861,12.499,7
+T026,"4B, perfect search, checked",right,42.5,0.04861,12.499,119
+T027,"4B, perfect search",right,13.45,0.05036,12.949,2
+T027,"4B, perfect search, checked",right,41.69,0.05036,12.949,114
+T028,"4B, perfect search",right,16.11,0.04991,12.834,13
+T028,"4B, perfect search, checked",right,44.6,0.04991,12.834,126
+T029,"4B, perfect search",right,14.13,0.04513,11.606,10
+T029,"4B, perfect search, checked",right,42.11,0.04513,11.606,121
+T030,"4B, perfect search",right,12.94,0.04934,12.687,1
+T030,"4B, perfect search, checked",right,41.68,0.04934,12.687,115
+T031,"4B, perfect search",right,13.74,0.04069,10.464,13
+T031,"4B, perfect search, checked",right,41.98,0.04069,10.464,125
+T032,"4B, perfect search",right,12.71,0.04256,10.945,7
+T032,"4B, perfect search, checked",right,40.44,0.04256,10.945,117
+T033,"4B, perfect search",right,16.44,0.05121,13.167,13
+T033,"4B, perfect search, checked",right,46.19,0.05121,13.167,131
+T034,"4B, perfect search",right,15.19,0.05221,13.425,7
+T034,"4B, perfect search, checked",right,44.94,0.05221,13.425,125
+T035,"4B, perfect search",right,14.83,0.04099,10.541,17
+T035,"4B, perfect search, checked",right,42.05,0.04099,10.541,125
+T036,"4B, perfect search",right,14.94,0.04926,12.668,9
+T036,"4B, perfect search, checked",right,41.66,0.04926,12.668,115
+T037,"4B, perfect search",right,14.11,0.04898,12.594,6
+T037,"4B, perfect search, checked",right,42.34,0.04898,12.594,118
+T038,"4B, perfect search",right,12.82,0.04298,11.053,7
+T038,"4B, perfect search, checked",right,41.56,0.04298,11.053,121
+T039,"4B, perfect search",right,11.84,0.03623,9.317,10
+T039,"4B, perfect search, checked",right,39.57,0.03623,9.317,120
+T040,"4B, perfect search",right,14.48,0.04944,12.713,7
+T040,"4B, perfect search, checked",right,41.7,0.04944,12.713,115
+T041,"4B, perfect search",right,17.23,0.05329,13.702,14
+T041,"4B, perfect search, checked",right,45.47,0.05329,13.702,126
+T042,"4B, perfect search",right,13.54,0.04384,11.273,9
+T042,"4B, perfect search, checked",right,41.78,0.04384,11.273,121
+T043,"4B, perfect search",right,17.42,0.05402,13.891,14
+T043,"4B, perfect search, checked",right,44.14,0.05402,13.891,120
+T044,"4B, perfect search",right,14.53,0.04081,10.494,16
+T044,"4B, perfect search, checked",right,42.76,0.04081,10.494,128
+T045,"4B, perfect search",right,12.92,0.04238,10.899,8
+T045,"4B, perfect search, checked",right,40.65,0.04238,10.899,118
+T046,"4B, perfect search",right,16,0.04753,12.221,15
+T046,"4B, perfect search, checked",right,44.24,0.04753,12.221,127
+T047,"4B, perfect search",wrong,16.62,0.05874,15.105,6
+T047,"4B, perfect search, checked",right,42.33,0.05874,15.105,108
+T048,"4B, perfect search",right,19.23,0.05715,14.696,18
+T048,"4B, perfect search, checked",right,48.73,0.05715,14.696,135
+T049,"4B, perfect search",right,13.86,0.048,12.344,6
+T049,"4B, perfect search, checked",right,42.09,0.048,12.344,118
+T050,"4B, perfect search",right,20.68,0.07161,18.415,9
+T050,"4B, perfect search, checked",right,48.67,0.07161,18.415,120
+T051,"4B, perfect search",right,14.73,0.05434,13.972,3
+T051,"4B, perfect search, checked",right,42.71,0.05434,13.972,114
+T052,"4B, perfect search",right,18.04,0.0584,15.016,12
+T052,"4B, perfect search, checked",right,49.05,0.0584,15.016,135
+T053,"4B, perfect search",right,11.67,0.04341,11.162,2
+T053,"4B, perfect search, checked",right,40.91,0.04341,11.162,118
+T054,"4B, perfect search",right,16.77,0.05541,14.249,10
+T054,"4B, perfect search, checked",right,44.75,0.05541,14.249,121
+T055,"4B, perfect search",right,10.51,0.03205,8.241,9
+T055,"4B, perfect search, checked",right,40.26,0.03205,8.241,127
+T056,"4B, perfect search",right,17.96,0.06592,16.95,4
+T056,"4B, perfect search, checked",right,45.44,0.06592,16.95,113
+T057,"4B, perfect search",right,12.53,0.04482,11.524,4
+T057,"4B, perfect search, checked",right,41.27,0.04482,11.524,118
+T058,"4B, perfect search",right,14.84,0.0391,10.054,19
+T058,"4B, perfect search, checked",right,43.33,0.0391,10.054,132
+T059,"4B, perfect search",right,12.01,0.04473,11.501,2
+T059,"4B, perfect search, checked",right,39.99,0.04473,11.501,113
+T060,"4B, perfect search",right,15.97,0.04838,12.441,14
+T060,"4B, perfect search, checked",right,43.7,0.04838,12.441,124
+T061,"4B, perfect search",right,11.74,0.04466,11.485,1
+T061,"4B, perfect search, checked",right,38.21,0.04466,11.485,106
+T062,"4B, perfect search",right,18.07,0.0585,15.042,12
+T062,"4B, perfect search, checked",right,44.54,0.0585,15.042,117
+T063,"4B, perfect search",right,17.44,0.05508,14.163,13
+T063,"4B, perfect search, checked",right,44.16,0.05508,14.163,119
+T064,"4B, perfect search",right,11.83,0.03718,9.56,9
+T064,"4B, perfect search, checked",right,39.06,0.03718,9.56,117
+T065,"4B, perfect search",right,12.58,0.0401,10.311,9
+T065,"4B, perfect search, checked",right,39.81,0.0401,10.311,117
+T066,"4B, perfect search",right,17.03,0.05543,14.253,11
+T066,"4B, perfect search, checked",right,44.76,0.05543,14.253,121
+T067,"4B, perfect search",right,14.47,0.05139,13.214,5
+T067,"4B, perfect search, checked",right,42.21,0.05139,13.214,115
+T068,"4B, perfect search",right,14.95,0.04931,12.68,9
+T068,"4B, perfect search, checked",right,40.66,0.04931,12.68,111
+T069,"4B, perfect search",right,14.24,0.04655,11.971,9
+T069,"4B, perfect search, checked",right,39.95,0.04655,11.971,111
+T070,"4B, perfect search",right,12.03,0.04482,11.524,2
+T070,"4B, perfect search, checked",right,39.76,0.04482,11.524,112
+T071,"4B, perfect search",right,12.98,0.04458,11.463,6
+T071,"4B, perfect search, checked",right,40.71,0.04458,11.463,116
+T072,"4B, perfect search",right,11.1,0.03629,9.332,7
+T072,"4B, perfect search, checked",right,37.82,0.03629,9.332,113
+T073,"4B, perfect search",right,10.69,0.03668,9.432,5
+T073,"4B, perfect search, checked",right,37.42,0.03668,9.432,111
+T074,"4B, perfect search",right,12.7,0.04841,12.448,1
+T074,"4B, perfect search, checked",right,40.18,0.04841,12.448,110
+T075,"4B, perfect search",right,12.48,0.03775,9.707,11
+T075,"4B, perfect search, checked",right,39.45,0.03775,9.707,118
+T076,"4B, perfect search",right,12.68,0.04638,11.927,3
+T076,"4B, perfect search, checked",right,39.66,0.04638,11.927,110
+T077,"4B, perfect search",right,12.3,0.03605,9.27,12
+T077,"4B, perfect search, checked",right,41.03,0.03605,9.27,126
+T078,"4B, perfect search",right,13.6,0.04701,12.089,6
+T078,"4B, perfect search, checked",right,40.58,0.04701,12.089,113
+T079,"4B, perfect search",right,15.03,0.04765,12.252,11
+T079,"4B, perfect search, checked",right,40.99,0.04765,12.252,114
+T080,"4B, perfect search",right,13.22,0.03671,9.439,15
+T080,"4B, perfect search, checked",right,39.19,0.03671,9.439,118
+T081,"4B, perfect search",right,10.05,0.03518,9.046,4
+T081,"4B, perfect search, checked",right,10.05,0.03518,9.046,4
+T082,"4B, perfect search",right,10.23,0.03588,9.225,4
+T082,"4B, perfect search, checked",right,10.23,0.03588,9.225,4
+T083,"4B, perfect search",right,10.29,0.03608,9.278,4
+T083,"4B, perfect search, checked",right,10.29,0.03608,9.278,4
+T084,"4B, perfect search",right,10.41,0.03656,9.401,4
+T084,"4B, perfect search, checked",right,10.41,0.03656,9.401,4
+T085,"4B, perfect search",right,10.58,0.03722,9.571,4
+T085,"4B, perfect search, checked",right,10.58,0.03722,9.571,4
+T086,"4B, perfect search",right,11.63,0.04129,10.617,4
+T086,"4B, perfect search, checked",right,11.63,0.04129,10.617,4
+T087,"4B, perfect search",right,11.63,0.0413,10.619,4
+T087,"4B, perfect search, checked",right,11.63,0.0413,10.619,4
+T088,"4B, perfect search",right,10.73,0.03781,9.722,4
+T088,"4B, perfect search, checked",right,10.73,0.03781,9.722,4
+T089,"4B, perfect search",right,10.03,0.03507,9.018,4
+T089,"4B, perfect search, checked",right,10.03,0.03507,9.018,4
+T090,"4B, perfect search",right,10.27,0.036,9.257,4
+T090,"4B, perfect search, checked",right,10.27,0.036,9.257,4
+T091,"4B, perfect search",right,11.02,0.03892,10.009,4
+T091,"4B, perfect search, checked",right,11.02,0.03892,10.009,4
+T092,"4B, perfect search",right,10.36,0.03638,9.355,4
+T092,"4B, perfect search, checked",right,10.36,0.03638,9.355,4
+T093,"4B, perfect search",right,10.29,0.03611,9.285,4
+T093,"4B, perfect search, checked",right,10.29,0.03611,9.285,4
+T094,"4B, perfect search",right,10.79,0.03806,9.786,4
+T094,"4B, perfect search, checked",right,10.79,0.03806,9.786,4
+T095,"4B, perfect search",right,11.79,0.04191,10.778,4
+T095,"4B, perfect search, checked",right,11.79,0.04191,10.778,4
+T096,"4B, perfect search",right,12.08,0.04307,11.075,4
+T096,"4B, perfect search, checked",right,12.08,0.04307,11.075,4
+T097,"4B, perfect search",right,10.48,0.03683,9.47,4
+T097,"4B, perfect search, checked",right,10.48,0.03683,9.47,4
+T098,"4B, perfect search",right,9.98,0.0349,8.973,4
+T098,"4B, perfect search, checked",right,9.98,0.0349,8.973,4
+T099,"4B, perfect search",right,10.49,0.03685,9.477,4
+T099,"4B, perfect search, checked",right,10.49,0.03685,9.477,4
+T100,"4B, perfect search",right,11.23,0.03976,10.224,4
+T100,"4B, perfect search, checked",right,11.23,0.03976,10.224,4
+T001,4B,wrong,14.93,0.0463,11.906,12
+T001,"4B, checked",right,44.43,0.0463,11.906,129
+T002,4B,right,12.27,0.04576,11.768,2
+T002,"4B, checked",right,41.52,0.04576,11.768,118
+T003,4B,right,13.25,0.04566,11.742,6
+T003,"4B, checked",right,42.5,0.04566,11.742,122
+T004,4B,right,12.01,0.04474,11.505,2
+T004,"4B, checked",right,39.99,0.04474,11.505,113
+T005,4B,right,13.27,0.04474,11.504,7
+T005,"4B, checked",right,41.25,0.04474,11.504,118
+T006,4B,right,10.59,0.03334,8.572,8
+T006,"4B, checked",right,38.82,0.03334,8.572,120
+T007,4B,right,10.54,0.0351,9.026,6
+T007,"4B, checked",right,37.26,0.0351,9.026,112
+T008,4B,right,10.49,0.03392,8.721,7
+T008,"4B, checked",right,37.21,0.03392,8.721,113
+T009,4B,right,15.23,0.0504,12.959,9
+T009,"4B, checked",right,43.46,0.0504,12.959,121
+T010,4B,right,13.37,0.04513,11.605,7
+T010,"4B, checked",right,41.35,0.04513,11.605,118
+T011,4B,right,11.93,0.04444,11.428,2
+T011,"4B, checked",right,41.18,0.04444,11.428,118
+T012,4B,right,10.82,0.04011,10.313,2
+T012,"4B, checked",right,40.06,0.04011,10.313,118
+T013,4B,right,13.19,0.04248,10.923,9
+T013,"4B, checked",right,44.2,0.04248,10.923,132
+T014,4B,right,12.98,0.04558,11.72,5
+T014,"4B, checked",right,40.71,0.04558,11.72,115
+T015,4B,right,11.81,0.04397,11.306,2
+T015,"4B, checked",right,39.54,0.04397,11.306,112
+T016,4B,right,10.71,0.03479,8.947,7
+T016,"4B, checked",right,39.7,0.03479,8.947,122
+T017,4B,right,14.42,0.04823,12.402,8
+T017,"4B, checked",right,43.41,0.04823,12.402,123
+T018,4B,right,14.56,0.04781,12.294,9
+T018,"4B, checked",right,42.55,0.04781,12.294,120
+T019,4B,right,11.86,0.03533,9.084,11
+T019,"4B, checked",right,39.84,0.03533,9.084,122
+T020,4B,right,15.67,0.04916,12.64,12
+T020,"4B, checked",right,43.14,0.04916,12.64,121
+T021,4B,right,14.86,0.047,12.087,11
+T021,"4B, checked",right,42.34,0.047,12.087,120
+T022,4B,wrong,15.14,0.05007,12.876,9
+T022,"4B, checked",right,43.13,0.05007,12.876,120
+T023,4B,right,11.56,0.03614,9.294,9
+T023,"4B, checked",right,39.55,0.03614,9.294,120
+T024,4B,right,15.68,0.04923,12.658,12
+T024,"4B, checked",right,42.91,0.04923,12.658,120
+T025,4B,right,12.2,0.04645,11.945,1
+T025,"4B, checked",right,40.43,0.04645,11.945,113
+T026,4B,right,14.26,0.04861,12.499,7
+T026,"4B, checked",right,42.5,0.04861,12.499,119
+T027,4B,right,13.45,0.05036,12.949,2
+T027,"4B, checked",right,41.69,0.05036,12.949,114
+T028,4B,right,16.11,0.04991,12.834,13
+T028,"4B, checked",right,44.6,0.04991,12.834,126
+T029,4B,right,14.13,0.04513,11.606,10
+T029,"4B, checked",right,42.11,0.04513,11.606,121
+T030,4B,right,12.94,0.04934,12.687,1
+T030,"4B, checked",right,41.68,0.04934,12.687,115
+T031,4B,right,13.74,0.04069,10.464,13
+T031,"4B, checked",right,41.98,0.04069,10.464,125
+T032,4B,right,12.71,0.04256,10.945,7
+T032,"4B, checked",right,40.44,0.04256,10.945,117
+T033,4B,right,16.44,0.05121,13.167,13
+T033,"4B, checked",right,46.19,0.05121,13.167,131
+T034,4B,right,15.19,0.05221,13.425,7
+T034,"4B, checked",right,44.94,0.05221,13.425,125
+T035,4B,right,14.83,0.04099,10.541,17
+T035,"4B, checked",right,42.05,0.04099,10.541,125
+T036,4B,right,14.94,0.04926,12.668,9
+T036,"4B, checked",right,41.66,0.04926,12.668,115
+T037,4B,right,14.11,0.04898,12.594,6
+T037,"4B, checked",right,42.34,0.04898,12.594,118
+T038,4B,right,12.82,0.04298,11.053,7
+T038,"4B, checked",right,41.56,0.04298,11.053,121
+T039,4B,right,11.84,0.03623,9.317,10
+T039,"4B, checked",right,39.57,0.03623,9.317,120
+T040,4B,right,14.48,0.04944,12.713,7
+T040,"4B, checked",right,41.7,0.04944,12.713,115
+T041,4B,right,17.23,0.05329,13.702,14
+T041,"4B, checked",right,45.47,0.05329,13.702,126
+T042,4B,right,13.54,0.04384,11.273,9
+T042,"4B, checked",right,41.78,0.04384,11.273,121
+T043,4B,right,17.42,0.05402,13.891,14
+T043,"4B, checked",right,44.14,0.05402,13.891,120
+T044,4B,none,10.27,0.03603,9.264,4
+T044,"4B, checked",none,10.27,0.03603,9.264,4
+T045,4B,right,12.92,0.04238,10.899,8
+T045,"4B, checked",right,40.65,0.04238,10.899,118
+T046,4B,none,11.66,0.04144,10.655,4
+T046,"4B, checked",none,11.66,0.04144,10.655,4
+T047,4B,none,12.97,0.04652,11.961,4
+T047,"4B, checked",none,12.97,0.04652,11.961,4
+T048,4B,none,13.92,0.05022,12.913,4
+T048,"4B, checked",none,13.92,0.05022,12.913,4
+T049,4B,right,13.86,0.048,12.344,6
+T049,"4B, checked",right,42.09,0.048,12.344,118
+T050,4B,right,20.68,0.07161,18.415,9
+T050,"4B, checked",right,48.67,0.07161,18.415,120
+T051,4B,right,14.73,0.05434,13.972,3
+T051,"4B, checked",right,42.71,0.05434,13.972,114
+T052,4B,right,18.04,0.0584,15.016,12
+T052,"4B, checked",right,49.05,0.0584,15.016,135
+T053,4B,right,18.26,0.06905,17.756,2
+T053,"4B, checked",right,47.5,0.06905,17.756,118
+T054,4B,right,16.77,0.05541,14.249,10
+T054,"4B, checked",right,44.75,0.05541,14.249,121
+T055,4B,none,14.21,0.05133,13.199,4
+T055,"4B, checked",none,14.21,0.05133,13.199,4
+T056,4B,right,17.96,0.06592,16.95,4
+T056,"4B, checked",right,45.44,0.06592,16.95,113
+T057,4B,none,11.69,0.04154,10.681,4
+T057,"4B, checked",none,11.69,0.04154,10.681,4
+T058,4B,right,19.14,0.05582,14.355,19
+T058,"4B, checked",right,47.63,0.05582,14.355,132
+T059,4B,right,12.01,0.04473,11.501,2
+T059,"4B, checked",right,39.99,0.04473,11.501,113
+T060,4B,right,16.78,0.05152,13.248,14
+T060,"4B, checked",right,44.51,0.05152,13.248,124
+T061,4B,right,11.65,0.04433,11.399,1
+T061,"4B, checked",right,38.12,0.04433,11.399,106
+T062,4B,right,18.07,0.0585,15.042,12
+T062,"4B, checked",right,44.54,0.0585,15.042,117
+T063,4B,right,17.44,0.05508,14.163,13
+T063,"4B, checked",right,44.16,0.05508,14.163,119
+T064,4B,right,11.83,0.03718,9.56,9
+T064,"4B, checked",right,39.06,0.03718,9.56,117
+T065,4B,right,12.39,0.03937,10.123,9
+T065,"4B, checked",right,39.62,0.03937,10.123,117
+T066,4B,right,17.03,0.05543,14.253,11
+T066,"4B, checked",right,44.76,0.05543,14.253,121
+T067,4B,right,14.48,0.05142,13.223,5
+T067,"4B, checked",right,42.21,0.05142,13.223,115
+T068,4B,right,12.39,0.03937,10.123,9
+T068,"4B, checked",right,38.11,0.03937,10.123,111
+T069,4B,right,15.48,0.05137,13.21,9
+T069,"4B, checked",right,41.19,0.05137,13.21,111
+T070,4B,right,12.49,0.03975,10.222,9
+T070,"4B, checked",right,40.22,0.03975,10.222,119
+T071,4B,right,12.98,0.04458,11.463,6
+T071,"4B, checked",right,40.71,0.04458,11.463,116
+T072,4B,right,13.94,0.04735,12.175,7
+T072,"4B, checked",right,40.66,0.04735,12.175,113
+T073,4B,right,9.86,0.03345,8.601,5
+T073,"4B, checked",right,36.58,0.03345,8.601,111
+T074,4B,right,11.91,0.04532,11.654,1
+T074,"4B, checked",right,39.39,0.04532,11.654,110
+T075,4B,right,12.48,0.03775,9.707,11
+T075,"4B, checked",right,39.45,0.03775,9.707,118
+T076,4B,right,12.38,0.0452,11.623,3
+T076,"4B, checked",right,39.35,0.0452,11.623,110
+T077,4B,right,12.3,0.03605,9.27,12
+T077,"4B, checked",right,41.03,0.03605,9.27,126
+T078,4B,right,15.5,0.04752,12.22,13
+T078,"4B, checked",right,42.47,0.04752,12.22,120
+T079,4B,right,15.03,0.04765,12.252,11
+T079,"4B, checked",right,40.99,0.04765,12.252,114
+T080,4B,right,13.22,0.03671,9.439,15
+T080,"4B, checked",right,39.19,0.03671,9.439,118
+T081,4B,right,10.05,0.03518,9.046,4
+T081,"4B, checked",right,10.05,0.03518,9.046,4
+T082,4B,right,10.23,0.03588,9.225,4
+T082,"4B, checked",right,10.23,0.03588,9.225,4
+T083,4B,right,10.29,0.03608,9.278,4
+T083,"4B, checked",right,10.29,0.03608,9.278,4
+T084,4B,right,10.41,0.03656,9.401,4
+T084,"4B, checked",right,10.41,0.03656,9.401,4
+T085,4B,right,10.58,0.03722,9.571,4
+T085,"4B, checked",right,10.58,0.03722,9.571,4
+T086,4B,right,11.63,0.04129,10.617,4
+T086,"4B, checked",right,11.63,0.04129,10.617,4
+T087,4B,right,11.63,0.0413,10.619,4
+T087,"4B, checked",right,11.63,0.0413,10.619,4
+T088,4B,right,10.73,0.03781,9.722,4
+T088,"4B, checked",right,10.73,0.03781,9.722,4
+T089,4B,right,10.03,0.03507,9.018,4
+T089,"4B, checked",right,10.03,0.03507,9.018,4
+T090,4B,right,10.27,0.036,9.257,4
+T090,"4B, checked",right,10.27,0.036,9.257,4
+T091,4B,right,11.02,0.03892,10.009,4
+T091,"4B, checked",right,11.02,0.03892,10.009,4
+T092,4B,right,10.36,0.03638,9.355,4
+T092,"4B, checked",right,10.36,0.03638,9.355,4
+T093,4B,right,10.29,0.03611,9.285,4
+T093,"4B, checked",right,10.29,0.03611,9.285,4
+T094,4B,right,10.79,0.03806,9.786,4
+T094,"4B, checked",right,10.79,0.03806,9.786,4
+T095,4B,right,11.79,0.04191,10.778,4
+T095,"4B, checked",right,11.79,0.04191,10.778,4
+T096,4B,right,12.08,0.04307,11.075,4
+T096,"4B, checked",right,12.08,0.04307,11.075,4
+T097,4B,right,10.48,0.03683,9.47,4
+T097,"4B, checked",right,10.48,0.03683,9.47,4
+T098,4B,right,9.98,0.0349,8.973,4
+T098,"4B, checked",right,9.98,0.0349,8.973,4
+T099,4B,right,10.49,0.03685,9.477,4
+T099,"4B, checked",right,10.49,0.03685,9.477,4
+T100,4B,right,11.23,0.03976,10.224,4
+T100,"4B, checked",right,11.23,0.03976,10.224,4
+T001,"9B, perfect search",right,21.58,0.07215,18.552,12
+T001,"9B, perfect search, checked",right,51.07,0.07215,18.552,129
+T002,"9B, perfect search",right,15.97,0.06013,15.461,2
+T002,"9B, perfect search, checked",right,45.21,0.06013,15.461,118
+T003,"9B, perfect search",right,18.99,0.06797,17.479,6
+T003,"9B, perfect search, checked",right,48.24,0.06797,17.479,122
+T004,"9B, perfect search",right,23.78,0.08069,20.75,12
+T004,"9B, perfect search, checked",right,51.76,0.08069,20.75,123
+T005,"9B, perfect search",right,18.34,0.06445,16.574,7
+T005,"9B, perfect search, checked",right,46.32,0.06445,16.574,118
+T006,"9B, perfect search",right,17.42,0.06384,16.415,4
+T006,"9B, perfect search, checked",right,45.66,0.06384,16.415,116
+T007,"9B, perfect search",right,16.68,0.05897,15.164,6
+T007,"9B, perfect search, checked",right,43.4,0.05897,15.164,112
+T008,"9B, perfect search",right,16.03,0.05548,14.266,7
+T008,"9B, perfect search, checked",right,42.75,0.05548,14.266,113
+T009,"9B, perfect search",right,20.37,0.07039,18.099,9
+T009,"9B, perfect search, checked",right,48.6,0.07039,18.099,121
+T010,"9B, perfect search",right,14.09,0.05285,13.59,2
+T010,"9B, perfect search, checked",right,42.08,0.05285,13.59,113
+T011,"9B, perfect search",right,24.52,0.0826,21.241,13
+T011,"9B, perfect search, checked",right,53.76,0.0826,21.241,129
+T012,"9B, perfect search",right,16.72,0.06307,16.219,2
+T012,"9B, perfect search, checked",right,45.97,0.06307,16.219,118
+T013,"9B, perfect search",right,18.66,0.06373,16.389,9
+T013,"9B, perfect search, checked",right,49.67,0.06373,16.389,132
+T014,"9B, perfect search",right,16.67,0.05992,15.409,5
+T014,"9B, perfect search, checked",right,44.4,0.05992,15.409,115
+T015,"9B, perfect search",right,14.75,0.05541,14.249,2
+T015,"9B, perfect search, checked",right,42.48,0.05541,14.249,112
+T016,"9B, perfect search",right,16.24,0.0563,14.477,7
+T016,"9B, perfect search, checked",right,45.23,0.0563,14.477,122
+T017,"9B, perfect search",right,16.86,0.05773,14.846,8
+T017,"9B, perfect search, checked",right,45.85,0.05773,14.846,123
+T018,"9B, perfect search",right,13.87,0.05197,13.364,2
+T018,"9B, perfect search, checked",right,41.85,0.05197,13.364,113
+T019,"9B, perfect search",right,18.63,0.06166,15.856,11
+T019,"9B, perfect search, checked",right,46.61,0.06166,15.856,122
+T020,"9B, perfect search",right,15.52,0.05351,13.759,7
+T020,"9B, perfect search, checked",right,43,0.05351,13.759,116
+T021,"9B, perfect search",right,17.14,0.05978,15.372,7
+T021,"9B, perfect search, checked",right,44.62,0.05978,15.372,116
+T022,"9B, perfect search",right,16.76,0.05732,14.74,8
+T022,"9B, perfect search, checked",right,44.74,0.05732,14.74,119
+T023,"9B, perfect search",right,12.85,0.04898,12.596,1
+T023,"9B, perfect search, checked",right,40.83,0.04898,12.596,112
+T024,"9B, perfect search",right,15.61,0.05873,15.102,2
+T024,"9B, perfect search, checked",right,42.83,0.05873,15.102,110
+T025,"9B, perfect search",right,20.3,0.06914,17.78,10
+T025,"9B, perfect search, checked",right,48.54,0.06914,17.78,122
+T026,"9B, perfect search",right,12.86,0.04806,12.359,2
+T026,"9B, perfect search, checked",right,41.1,0.04806,12.359,114
+T027,"9B, perfect search",right,12.84,0.04797,12.334,2
+T027,"9B, perfect search, checked",right,41.07,0.04797,12.334,114
+T028,"9B, perfect search",right,19.35,0.06252,16.077,13
+T028,"9B, perfect search, checked",right,47.84,0.06252,16.077,126
+T029,"9B, perfect search",right,15.37,0.05781,14.865,2
+T029,"9B, perfect search, checked",right,43.35,0.05781,14.865,113
+T030,"9B, perfect search",right,19.94,0.06579,16.918,12
+T030,"9B, perfect search, checked",right,48.68,0.06579,16.918,126
+T031,"9B, perfect search",right,21.24,0.06986,17.963,13
+T031,"9B, perfect search, checked",right,49.48,0.06986,17.963,125
+T032,"9B, perfect search",right,17.61,0.06162,15.845,7
+T032,"9B, perfect search, checked",right,45.34,0.06162,15.845,117
+T033,"9B, perfect search",right,21.65,0.06949,17.87,15
+T033,"9B, perfect search, checked",right,51.4,0.06949,17.87,133
+T034,"9B, perfect search",right,17.61,0.06163,15.847,7
+T034,"9B, perfect search, checked",right,47.36,0.06163,15.847,125
+T035,"9B, perfect search",right,20.7,0.06774,17.418,13
+T035,"9B, perfect search, checked",right,47.92,0.06774,17.418,121
+T036,"9B, perfect search",right,23.4,0.08218,21.132,9
+T036,"9B, perfect search, checked",right,50.12,0.08218,21.132,115
+T037,"9B, perfect search",right,18.19,0.06976,17.937,1
+T037,"9B, perfect search, checked",right,46.42,0.06976,17.937,113
+T038,"9B, perfect search",right,19.65,0.06955,17.885,7
+T038,"9B, perfect search, checked",right,48.39,0.06955,17.885,121
+T039,"9B, perfect search",right,21.9,0.07537,19.382,10
+T039,"9B, perfect search, checked",right,49.63,0.07537,19.382,120
+T040,"9B, perfect search",right,17.37,0.06068,15.603,7
+T040,"9B, perfect search, checked",right,44.59,0.06068,15.603,115
+T041,"9B, perfect search",right,21.33,0.06923,17.802,14
+T041,"9B, perfect search, checked",right,49.57,0.06923,17.802,126
+T042,"9B, perfect search",right,16,0.0573,14.735,5
+T042,"9B, perfect search, checked",right,44.23,0.0573,14.735,117
+T043,"9B, perfect search",right,22.69,0.0696,17.896,19
+T043,"9B, perfect search, checked",right,49.41,0.0696,17.896,125
+T044,"9B, perfect search",right,19.48,0.06103,15.694,15
+T044,"9B, perfect search, checked",right,47.71,0.06103,15.694,127
+T045,"9B, perfect search",right,18.97,0.06202,15.949,12
+T045,"9B, perfect search, checked",right,46.71,0.06202,15.949,122
+T046,"9B, perfect search",right,20.46,0.06289,16.172,17
+T046,"9B, perfect search, checked",right,48.69,0.06289,16.172,129
+T047,"9B, perfect search",wrong,19.47,0.06886,17.707,7
+T047,"9B, perfect search, checked",right,45.19,0.06886,17.707,109
+T048,"9B, perfect search",right,17.5,0.05924,15.234,9
+T048,"9B, perfect search, checked",right,47,0.05924,15.234,126
+T049,"9B, perfect search",right,16.91,0.05891,15.149,7
+T049,"9B, perfect search, checked",right,45.15,0.05891,15.149,119
+T050,"9B, perfect search",right,16.37,0.05385,13.847,10
+T050,"9B, perfect search, checked",right,44.35,0.05385,13.847,121
+T051,"9B, perfect search",right,16.25,0.05632,14.482,7
+T051,"9B, perfect search, checked",right,44.23,0.05632,14.482,118
+T052,"9B, perfect search",right,14.63,0.05103,13.122,6
+T052,"9B, perfect search, checked",right,45.64,0.05103,13.122,129
+T053,"9B, perfect search",right,13.26,0.0496,12.754,2
+T053,"9B, perfect search, checked",right,42.5,0.0496,12.754,118
+T054,"9B, perfect search",right,17.04,0.05645,14.517,10
+T054,"9B, perfect search, checked",right,45.02,0.05645,14.517,121
+T055,"9B, perfect search",right,19.1,0.06545,16.831,9
+T055,"9B, perfect search, checked",right,48.85,0.06545,16.831,127
+T056,"9B, perfect search",right,14.49,0.05537,14.238,1
+T056,"9B, perfect search, checked",right,41.97,0.05537,14.238,110
+T057,"9B, perfect search",right,13.86,0.05192,13.352,2
+T057,"9B, perfect search, checked",right,42.6,0.05192,13.352,116
+T058,"9B, perfect search",right,22.02,0.06701,17.232,19
+T058,"9B, perfect search, checked",right,50.51,0.06701,17.232,132
+T059,"9B, perfect search",right,16.03,0.05647,14.522,6
+T059,"9B, perfect search, checked",right,44.02,0.05647,14.522,117
+T060,"9B, perfect search",right,17.7,0.05706,14.672,12
+T060,"9B, perfect search, checked",right,45.43,0.05706,14.672,122
+T061,"9B, perfect search",right,13.39,0.05009,12.881,2
+T061,"9B, perfect search, checked",right,39.86,0.05009,12.881,107
+T062,"9B, perfect search",right,16.02,0.06036,15.52,2
+T062,"9B, perfect search, checked",right,42.49,0.06036,15.52,107
+T063,"9B, perfect search",right,20.37,0.06646,17.09,13
+T063,"9B, perfect search, checked",right,47.09,0.06646,17.09,119
+T064,"9B, perfect search",right,14.6,0.05188,13.341,5
+T064,"9B, perfect search, checked",right,41.83,0.05188,13.341,113
+T065,"9B, perfect search",right,20.59,0.07126,18.324,9
+T065,"9B, perfect search, checked",right,47.82,0.07126,18.324,117
+T066,"9B, perfect search",right,14.66,0.05409,13.908,3
+T066,"9B, perfect search, checked",right,42.4,0.05409,13.908,113
+T067,"9B, perfect search",right,17.08,0.06152,15.819,5
+T067,"9B, perfect search, checked",right,44.81,0.06152,15.819,115
+T068,"9B, perfect search",right,21.24,0.0728,18.719,10
+T068,"9B, perfect search, checked",right,46.95,0.0728,18.719,112
+T069,"9B, perfect search",right,23.68,0.0774,19.902,15
+T069,"9B, perfect search, checked",right,49.4,0.0774,19.902,117
+T070,"9B, perfect search",right,16.26,0.06129,15.76,2
+T070,"9B, perfect search, checked",right,44,0.06129,15.76,112
+T071,"9B, perfect search",right,17.86,0.06358,16.35,6
+T071,"9B, perfect search, checked",right,45.59,0.06358,16.35,116
+T072,"9B, perfect search",right,19.1,0.06741,17.333,7
+T072,"9B, perfect search, checked",right,45.82,0.06741,17.333,113
+T073,"9B, perfect search",right,13.45,0.05036,12.949,2
+T073,"9B, perfect search, checked",right,40.18,0.05036,12.949,108
+T074,"9B, perfect search",wrong,16.71,0.05911,15.199,6
+T074,"9B, perfect search, checked",wrong,46.46,0.05911,15.199,124
+T075,"9B, perfect search",right,22.41,0.07638,19.641,11
+T075,"9B, perfect search, checked",right,49.39,0.07638,19.641,118
+T076,"9B, perfect search",none,22.97,0.0854,21.961,4
+T076,"9B, perfect search, checked",none,22.97,0.0854,21.961,4
+T077,"9B, perfect search",right,18.86,0.06258,16.091,11
+T077,"9B, perfect search, checked",right,47.6,0.06258,16.091,125
+T078,"9B, perfect search",right,13.89,0.04813,12.376,6
+T078,"9B, perfect search, checked",right,40.86,0.04813,12.376,113
+T079,"9B, perfect search",right,20.87,0.07037,18.094,11
+T079,"9B, perfect search, checked",right,46.83,0.07037,18.094,114
+T080,"9B, perfect search",right,15.39,0.05788,14.883,2
+T080,"9B, perfect search, checked",right,41.35,0.05788,14.883,105
+T081,"9B, perfect search",right,16.73,0.06115,15.725,4
+T081,"9B, perfect search, checked",right,16.73,0.06115,15.725,4
+T082,"9B, perfect search",right,14.94,0.05417,13.93,4
+T082,"9B, perfect search, checked",right,14.94,0.05417,13.93,4
+T083,"9B, perfect search",right,15.4,0.05597,14.393,4
+T083,"9B, perfect search, checked",right,15.4,0.05597,14.393,4
+T084,"9B, perfect search",right,18.32,0.06734,17.315,4
+T084,"9B, perfect search, checked",right,18.32,0.06734,17.315,4
+T085,"9B, perfect search",right,17.98,0.06601,16.973,4
+T085,"9B, perfect search, checked",right,17.98,0.06601,16.973,4
+T086,"9B, perfect search",right,15.81,0.05754,14.797,4
+T086,"9B, perfect search, checked",right,15.81,0.05754,14.797,4
+T087,"9B, perfect search",right,16.01,0.05835,15.004,4
+T087,"9B, perfect search, checked",right,16.01,0.05835,15.004,4
+T088,"9B, perfect search",right,18.58,0.06833,17.571,4
+T088,"9B, perfect search, checked",right,18.58,0.06833,17.571,4
+T089,"9B, perfect search",right,18.49,0.06799,17.482,4
+T089,"9B, perfect search, checked",right,18.49,0.06799,17.482,4
+T090,"9B, perfect search",right,14.89,0.054,13.886,4
+T090,"9B, perfect search, checked",right,14.89,0.054,13.886,4
+T091,"9B, perfect search",right,16.46,0.0601,15.454,4
+T091,"9B, perfect search, checked",right,16.46,0.0601,15.454,4
+T092,"9B, perfect search",right,14.95,0.05423,13.945,4
+T092,"9B, perfect search, checked",right,14.95,0.05423,13.945,4
+T093,"9B, perfect search",right,15.17,0.05506,14.159,4
+T093,"9B, perfect search, checked",right,15.17,0.05506,14.159,4
+T094,"9B, perfect search",right,15.68,0.05707,14.676,4
+T094,"9B, perfect search, checked",right,15.68,0.05707,14.676,4
+T095,"9B, perfect search",right,18.37,0.06753,17.364,4
+T095,"9B, perfect search, checked",right,18.37,0.06753,17.364,4
+T096,"9B, perfect search",right,18.4,0.06763,17.39,4
+T096,"9B, perfect search, checked",right,18.4,0.06763,17.39,4
+T097,"9B, perfect search",right,16.06,0.05852,15.048,4
+T097,"9B, perfect search, checked",right,16.06,0.05852,15.048,4
+T098,"9B, perfect search",right,16.06,0.05852,15.048,4
+T098,"9B, perfect search, checked",right,16.06,0.05852,15.048,4
+T099,"9B, perfect search",right,16.08,0.0586,15.069,4
+T099,"9B, perfect search, checked",right,16.08,0.0586,15.069,4
+T100,"9B, perfect search",right,18.43,0.06776,17.425,4
+T100,"9B, perfect search, checked",right,18.43,0.06776,17.425,4
+T001,9B,right,21.58,0.07215,18.552,12
+T001,"9B, checked",right,51.07,0.07215,18.552,129
+T002,9B,right,15.97,0.06013,15.461,2
+T002,"9B, checked",right,45.21,0.06013,15.461,118
+T003,9B,right,18.99,0.06797,17.479,6
+T003,"9B, checked",right,48.24,0.06797,17.479,122
+T004,9B,right,23.78,0.08069,20.75,12
+T004,"9B, checked",right,51.76,0.08069,20.75,123
+T005,9B,right,18.34,0.06445,16.574,7
+T005,"9B, checked",right,46.32,0.06445,16.574,118
+T006,9B,right,17.42,0.06384,16.415,4
+T006,"9B, checked",right,45.66,0.06384,16.415,116
+T007,9B,right,16.68,0.05897,15.164,6
+T007,"9B, checked",right,43.4,0.05897,15.164,112
+T008,9B,right,16.03,0.05548,14.266,7
+T008,"9B, checked",right,42.75,0.05548,14.266,113
+T009,9B,right,20.37,0.07039,18.099,9
+T009,"9B, checked",right,48.6,0.07039,18.099,121
+T010,9B,right,14.09,0.05285,13.59,2
+T010,"9B, checked",right,42.08,0.05285,13.59,113
+T011,9B,right,24.52,0.0826,21.241,13
+T011,"9B, checked",right,53.76,0.0826,21.241,129
+T012,9B,right,16.72,0.06307,16.219,2
+T012,"9B, checked",right,45.97,0.06307,16.219,118
+T013,9B,right,18.66,0.06373,16.389,9
+T013,"9B, checked",right,49.67,0.06373,16.389,132
+T014,9B,right,16.67,0.05992,15.409,5
+T014,"9B, checked",right,44.4,0.05992,15.409,115
+T015,9B,right,14.75,0.05541,14.249,2
+T015,"9B, checked",right,42.48,0.05541,14.249,112
+T016,9B,right,16.24,0.0563,14.477,7
+T016,"9B, checked",right,45.23,0.0563,14.477,122
+T017,9B,right,16.86,0.05773,14.846,8
+T017,"9B, checked",right,45.85,0.05773,14.846,123
+T018,9B,right,13.87,0.05197,13.364,2
+T018,"9B, checked",right,41.85,0.05197,13.364,113
+T019,9B,right,18.63,0.06166,15.856,11
+T019,"9B, checked",right,46.61,0.06166,15.856,122
+T020,9B,right,15.52,0.05351,13.759,7
+T020,"9B, checked",right,43,0.05351,13.759,116
+T021,9B,right,17.14,0.05978,15.372,7
+T021,"9B, checked",right,44.62,0.05978,15.372,116
+T022,9B,right,16.76,0.05732,14.74,8
+T022,"9B, checked",right,44.74,0.05732,14.74,119
+T023,9B,right,12.85,0.04898,12.596,1
+T023,"9B, checked",right,40.83,0.04898,12.596,112
+T024,9B,right,15.61,0.05873,15.102,2
+T024,"9B, checked",right,42.83,0.05873,15.102,110
+T025,9B,right,20.3,0.06914,17.78,10
+T025,"9B, checked",right,48.54,0.06914,17.78,122
+T026,9B,right,12.86,0.04806,12.359,2
+T026,"9B, checked",right,41.1,0.04806,12.359,114
+T027,9B,right,12.84,0.04797,12.334,2
+T027,"9B, checked",right,41.07,0.04797,12.334,114
+T028,9B,right,19.35,0.06252,16.077,13
+T028,"9B, checked",right,47.84,0.06252,16.077,126
+T029,9B,right,15.37,0.05781,14.865,2
+T029,"9B, checked",right,43.35,0.05781,14.865,113
+T030,9B,right,19.94,0.06579,16.918,12
+T030,"9B, checked",right,48.68,0.06579,16.918,126
+T031,9B,right,21.24,0.06986,17.963,13
+T031,"9B, checked",right,49.48,0.06986,17.963,125
+T032,9B,right,17.61,0.06162,15.845,7
+T032,"9B, checked",right,45.34,0.06162,15.845,117
+T033,9B,right,21.65,0.06949,17.87,15
+T033,"9B, checked",right,51.4,0.06949,17.87,133
+T034,9B,right,17.61,0.06163,15.847,7
+T034,"9B, checked",right,47.36,0.06163,15.847,125
+T035,9B,right,20.7,0.06774,17.418,13
+T035,"9B, checked",right,47.92,0.06774,17.418,121
+T036,9B,right,23.4,0.08218,21.132,9
+T036,"9B, checked",right,50.12,0.08218,21.132,115
+T037,9B,right,18.19,0.06976,17.937,1
+T037,"9B, checked",right,46.42,0.06976,17.937,113
+T038,9B,right,19.65,0.06955,17.885,7
+T038,"9B, checked",right,48.39,0.06955,17.885,121
+T039,9B,right,21.9,0.07537,19.382,10
+T039,"9B, checked",right,49.63,0.07537,19.382,120
+T040,9B,right,17.37,0.06068,15.603,7
+T040,"9B, checked",right,44.59,0.06068,15.603,115
+T041,9B,right,21.33,0.06923,17.802,14
+T041,"9B, checked",right,49.57,0.06923,17.802,126
+T042,9B,right,16,0.0573,14.735,5
+T042,"9B, checked",right,44.23,0.0573,14.735,117
+T043,9B,right,22.69,0.0696,17.896,19
+T043,"9B, checked",right,49.41,0.0696,17.896,125
+T044,9B,none,14.44,0.05222,13.428,4
+T044,"9B, checked",none,14.44,0.05222,13.428,4
+T045,9B,right,18.97,0.06202,15.949,12
+T045,"9B, checked",right,46.71,0.06202,15.949,122
+T046,9B,none,15.81,0.05757,14.804,4
+T046,"9B, checked",none,15.81,0.05757,14.804,4
+T047,9B,none,14.93,0.05413,13.919,4
+T047,"9B, checked",none,14.93,0.05413,13.919,4
+T048,9B,none,14.5,0.05248,13.495,4
+T048,"9B, checked",none,14.5,0.05248,13.495,4
+T049,9B,right,16.91,0.05891,15.149,7
+T049,"9B, checked",right,45.15,0.05891,15.149,119
+T050,9B,right,16.37,0.05385,13.847,10
+T050,"9B, checked",right,44.35,0.05385,13.847,121
+T051,9B,right,16.25,0.05632,14.482,7
+T051,"9B, checked",right,44.23,0.05632,14.482,118
+T052,9B,right,14.63,0.05103,13.122,6
+T052,"9B, checked",right,45.64,0.05103,13.122,129
+T053,9B,right,18.06,0.06141,15.792,9
+T053,"9B, checked",right,47.3,0.06141,15.792,125
+T054,9B,right,17.04,0.05645,14.517,10
+T054,"9B, checked",right,45.02,0.05645,14.517,121
+T055,9B,none,14.03,0.05065,13.023,4
+T055,"9B, checked",none,14.03,0.05065,13.023,4
+T056,9B,right,14.49,0.05537,14.238,1
+T056,"9B, checked",right,41.97,0.05537,14.238,110
+T057,9B,none,16.62,0.06072,15.614,4
+T057,"9B, checked",none,16.62,0.06072,15.614,4
+T058,9B,right,22.68,0.06959,17.894,19
+T058,"9B, checked",right,51.17,0.06959,17.894,132
+T059,9B,right,16.03,0.05647,14.522,6
+T059,"9B, checked",right,44.02,0.05647,14.522,117
+T060,9B,right,17.57,0.05658,14.549,12
+T060,"9B, checked",right,45.31,0.05658,14.549,122
+T061,9B,right,13.61,0.05096,13.104,2
+T061,"9B, checked",right,40.08,0.05096,13.104,107
+T062,9B,right,16.02,0.06036,15.52,2
+T062,"9B, checked",right,42.49,0.06036,15.52,107
+T063,9B,right,20.37,0.06646,17.09,13
+T063,"9B, checked",right,47.09,0.06646,17.09,119
+T064,9B,right,14.6,0.05188,13.341,5
+T064,"9B, checked",right,41.83,0.05188,13.341,113
+T065,9B,right,20,0.06994,17.985,8
+T065,"9B, checked",right,47.23,0.06994,17.985,116
+T066,9B,right,14.66,0.05409,13.908,3
+T066,"9B, checked",right,42.4,0.05409,13.908,113
+T067,9B,right,17.22,0.06208,15.963,5
+T067,"9B, checked",right,44.95,0.06208,15.963,115
+T068,9B,right,21.32,0.07309,18.795,10
+T068,"9B, checked",right,47.03,0.07309,18.795,112
+T069,9B,right,22.01,0.07383,18.984,12
+T069,"9B, checked",right,47.72,0.07383,18.984,114
+T070,9B,right,17.22,0.065,16.713,2
+T070,"9B, checked",right,44.95,0.065,16.713,112
+T071,9B,right,17.86,0.06358,16.35,6
+T071,"9B, checked",right,45.59,0.06358,16.35,116
+T072,9B,right,21.94,0.07846,20.176,7
+T072,"9B, checked",right,48.66,0.07846,20.176,113
+T073,9B,right,19.01,0.06904,17.754,5
+T073,"9B, checked",right,45.74,0.06904,17.754,111
+T074,9B,right,18.09,0.06446,16.575,6
+T074,"9B, checked",right,45.57,0.06446,16.575,115
+T075,9B,right,22.41,0.07638,19.641,11
+T075,"9B, checked",right,49.39,0.07638,19.641,118
+T076,9B,right,16.83,0.06251,16.073,3
+T076,"9B, checked",right,43.8,0.06251,16.073,110
+T077,9B,right,18.86,0.06258,16.091,11
+T077,"9B, checked",right,47.6,0.06258,16.091,125
+T078,9B,right,14.03,0.05262,13.53,2
+T078,"9B, checked",right,41.01,0.05262,13.53,109
+T079,9B,right,20.87,0.07037,18.094,11
+T079,"9B, checked",right,46.83,0.07037,18.094,114
+T080,9B,right,15.39,0.05788,14.883,2
+T080,"9B, checked",right,41.35,0.05788,14.883,105
+T081,9B,right,16.73,0.06115,15.725,4
+T081,"9B, checked",right,16.73,0.06115,15.725,4
+T082,9B,right,14.94,0.05417,13.93,4
+T082,"9B, checked",right,14.94,0.05417,13.93,4
+T083,9B,right,15.4,0.05597,14.393,4
+T083,"9B, checked",right,15.4,0.05597,14.393,4
+T084,9B,right,18.32,0.06734,17.315,4
+T084,"9B, checked",right,18.32,0.06734,17.315,4
+T085,9B,right,17.98,0.06601,16.973,4
+T085,"9B, checked",right,17.98,0.06601,16.973,4
+T086,9B,right,15.81,0.05754,14.797,4
+T086,"9B, checked",right,15.81,0.05754,14.797,4
+T087,9B,right,16.01,0.05835,15.004,4
+T087,"9B, checked",right,16.01,0.05835,15.004,4
+T088,9B,right,18.58,0.06833,17.571,4
+T088,"9B, checked",right,18.58,0.06833,17.571,4
+T089,9B,right,18.49,0.06799,17.482,4
+T089,"9B, checked",right,18.49,0.06799,17.482,4
+T090,9B,right,14.89,0.054,13.886,4
+T090,"9B, checked",right,14.89,0.054,13.886,4
+T091,9B,right,16.46,0.0601,15.454,4
+T091,"9B, checked",right,16.46,0.0601,15.454,4
+T092,9B,right,14.95,0.05423,13.945,4
+T092,"9B, checked",right,14.95,0.05423,13.945,4
+T093,9B,right,15.17,0.05506,14.159,4
+T093,"9B, checked",right,15.17,0.05506,14.159,4
+T094,9B,right,15.68,0.05707,14.676,4
+T094,"9B, checked",right,15.68,0.05707,14.676,4
+T095,9B,right,18.37,0.06753,17.364,4
+T095,"9B, checked",right,18.37,0.06753,17.364,4
+T096,9B,right,18.4,0.06763,17.39,4
+T096,"9B, checked",right,18.4,0.06763,17.39,4
+T097,9B,right,16.06,0.05852,15.048,4
+T097,"9B, checked",right,16.06,0.05852,15.048,4
+T098,9B,right,16.06,0.05852,15.048,4
+T098,"9B, checked",right,16.06,0.05852,15.048,4
+T099,9B,right,16.08,0.0586,15.069,4
+T099,"9B, checked",right,16.08,0.0586,15.069,4
+T100,9B,right,18.43,0.06776,17.425,4
+T100,"9B, checked",right,18.43,0.06776,17.425,4

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Product Decision Lab: set the bar, then run the test</title>
+<link rel="canonical" href="https://bhaveshjain.com/decision-lab">
+<link rel="icon" href="https://bhaveshjain.com/favicon.svg">
+<meta name="description" content="Should an AI answer questions from a folder of reports? Say what it must manage, run 100 real questions, and get go, revise or stop.">
+<style>
+:root{--bg:#0f3d30;--panel:#174a3b;--lane:#0b3026;--ok:#2b6551;--line:#326754;--ink:#f4f1e6;--dim:#b7cfc3;--bar:#ffd23f;--wrong:#ff8a66;--today:#8fc2ac;--w:22px}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",sans-serif}
+main{max-width:1000px;margin:auto;padding:clamp(28px,6vw,72px) 20px 64px}
+h1{font-size:clamp(2.2rem,7vw,4.1rem);line-height:1.02;letter-spacing:-.035em;margin:0 0 20px;max-width:14ch}
+h2{font-size:1.5rem;letter-spacing:-.015em;line-height:1.2;margin:60px 0 10px}
+h3{font-size:1.05rem;margin:0}
+p{max-width:62ch;margin:0 0 16px}
+.dim{color:var(--dim)}
+a{color:inherit;text-underline-offset:3px}
+[hidden]{display:none!important}
+button{font-family:inherit;font-size:.95rem;font-weight:600;line-height:1.2;min-height:44px;padding:8px 16px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+button.go{background:var(--bar);border-color:var(--bar);color:#1d2a10;padding:8px 26px;font-size:1.05rem;min-height:52px}
+button:disabled{opacity:.55;cursor:default}
+button.link{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600;color:var(--ink)}
+:focus-visible,button.link:focus-visible{outline:3px solid var(--bar);outline-offset:3px}
+
+.board{background:var(--panel);border-radius:14px;padding:clamp(18px,3.5vw,34px);margin:30px 0 0}
+.track+.track{margin-top:18px}
+.track .top{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap}
+.track label{font-weight:600;font-size:1.08rem}
+.track output b{font-size:1.5rem;letter-spacing:-.02em}
+.lane{position:relative;height:56px;margin-top:6px}
+.lane::before,.lane .zone,.lane .fill{content:"";position:absolute;top:14px;height:28px}
+.lane::before{left:0;right:0;background:var(--lane);border-radius:5px}
+.lane .zone{background:var(--ok)}
+.lane .fill{left:0;border-radius:5px 3px 3px 5px;background:var(--ink);top:20px;height:16px}
+.lane .fill.bad{background:var(--wrong)}
+.lane .today{position:absolute;top:10px;height:36px;width:0;border-left:3px dotted var(--today)}
+.lane .first{position:absolute;top:4px;height:48px;width:0;border-left:3px dashed var(--bar);opacity:.75}
+.lane input{appearance:none;-webkit-appearance:none;position:absolute;inset:0;width:100%;height:56px;margin:0;background:none;cursor:ew-resize;touch-action:pan-y}
+.lane input::-webkit-slider-runnable-track{height:56px;background:none}
+.lane input::-webkit-slider-thumb{-webkit-appearance:none;width:var(--w);height:56px;border:0;border-radius:7px;background:linear-gradient(var(--bar),var(--bar)) center/7px 100% no-repeat}
+.lane input::-moz-range-track{height:56px;background:none}
+.lane input::-moz-range-thumb{width:var(--w);height:56px;border:0;border-radius:7px;background:linear-gradient(var(--bar),var(--bar)) center/7px 100% no-repeat}
+.lane input:focus-visible{outline:3px solid var(--bar);outline-offset:2px;border-radius:5px}
+.got{margin:2px 0 0;min-height:1.6em;color:var(--dim);max-width:none}
+.got b{color:var(--ink)}
+.mark{display:inline-grid;place-items:center;width:1.35em;height:1.35em;border-radius:50%;font-size:.8em;font-weight:700;margin-right:.45em;background:var(--ink);color:var(--bg);vertical-align:.08em}
+.mark.no{background:var(--wrong);color:#33120a}
+.start{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;margin-top:20px}
+.start p{margin:0}
+
+.verdict{margin-top:14px;padding:20px 0;display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:8px 34px;align-items:center}
+.verdict strong{font-size:clamp(3.4rem,11vw,6.4rem);line-height:.95;letter-spacing:-.05em}
+.verdict p{margin:0 0 8px;font-size:1.12rem}
+.moved{border-left:4px solid var(--bar);padding:4px 0 4px 16px;margin:22px 0 0}
+.keys{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.9rem;color:var(--dim);margin:20px 0 0;padding:0;list-style:none}
+.keys i{display:inline-block;margin-right:8px;vertical-align:middle}
+.keys .k1{width:20px;height:10px;background:var(--ink);border-radius:3px}.keys .k2{height:18px;border-left:3px dotted var(--today)}.keys .k3{width:7px;height:18px;background:var(--bar);border-radius:3px}.keys .k4{height:18px;border-left:3px dashed var(--bar)}
+
+.change{display:flex;flex-wrap:wrap;gap:14px 30px;margin:18px 0 0}
+.change fieldset{border:0;padding:0;margin:0;min-width:0}
+.change legend{padding:0;margin-bottom:6px;font-size:.92rem;color:var(--dim)}
+.change div{display:flex;gap:6px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 4px}
+.list{list-style:none;margin:0;padding:0}
+.list li{border-top:1px solid var(--line);padding:18px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 32px}
+.list h3{line-height:1.35;grid-column:1/-1}
+.list h3 small{font-weight:400}
+.list p{margin:0}
+.list small{display:block;font-size:.86rem;color:var(--dim);margin-top:2px}
+details{margin-top:14px}
+summary{cursor:pointer;font-weight:600;padding:10px 0;font-size:.95rem}
+.list details{grid-column:1/-1;margin:0}
+.list summary{padding:6px 0;font-weight:400;font-size:.92rem;color:var(--dim);text-decoration:underline;text-underline-offset:3px;width:fit-content}
+.report{background:var(--panel);border-radius:8px;padding:14px 18px;margin:8px 0;font-size:.95rem}
+.report p{max-width:72ch}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:.93rem;font-variant-numeric:tabular-nums;width:100%}
+th,td{text-align:right;padding:9px 10px;border-top:1px solid var(--line);font-weight:400;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+thead th{color:var(--dim);border:0;vertical-align:bottom}
+.assume{display:flex;flex-wrap:wrap;gap:18px 34px;margin:6px 0 0}
+.assume label{display:grid;gap:4px;font-size:.92rem;color:var(--dim)}
+select{font-family:inherit;font-size:.95rem;font-weight:600;min-height:44px;padding:0 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+dl.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 32px;margin:18px 0}
+dl.three dt{font-weight:700;font-size:1.3rem;letter-spacing:-.02em}dl.three dd{margin:4px 0 0}
+@media(max-width:720px){
+ .list li{grid-template-columns:minmax(0,1fr)}
+ .verdict{grid-template-columns:minmax(0,1fr)}
+ dl.three{grid-template-columns:minmax(0,1fr)}
+ .start .go{width:100%}
+}
+@media(prefers-reduced-motion:no-preference){.lane .fill.ease,.lane .zone{transition:width .5s cubic-bezier(.2,.7,.2,1),left .5s cubic-bezier(.2,.7,.2,1)}}
+</style>
+</head>
+<body>
+<main>
+<h1>Set the bar before you see the results</h1>
+<p>A town office has 48 reports and a search box. Somebody suggests an AI that reads the search results and simply answers the question. Should they build it?</p>
+<p>Say what it would have to manage. Then run it on 100 questions and get an answer: go, revise or stop.</p>
+
+<section class="board" aria-label="Your bar">
+<div class="track" data-part="right"><div class="top"><label for="r-right">Right answers</label><output for="r-right"></output></div><div class="lane"><span class="zone"></span><span class="fill" hidden></span><span class="today" hidden></span><span class="first" hidden></span><input id="r-right" type="range" min="0" max="100" step="1"></div><p class="got"></p></div>
+<div class="track" data-part="wrong"><div class="top"><label for="r-wrong">Wrong answers, stated as fact</label><output for="r-wrong"></output></div><div class="lane"><span class="zone"></span><span class="fill" hidden></span><span class="today" hidden></span><span class="first" hidden></span><input id="r-wrong" type="range" min="0" max="40" step="1"></div><p class="got"></p></div>
+<div class="track" data-part="saves"><div class="top"><label for="r-saves">Time saved per question</label><output for="r-saves"></output></div><div class="lane"><span class="zone"></span><span class="fill" hidden></span><span class="first" hidden></span><input id="r-saves" type="range" min="0" max="60" step="1"></div><p class="got"></p></div>
+<div class="start"><button class="go" id="run" type="button">Set the bar and run the test</button><p class="dim" id="status" role="status">Drag the yellow bars. The results stay hidden until you start.</p></div>
+<ul class="keys" id="keys" hidden><li><i class="k1"></i>The assistant</li><li><i class="k2"></i>The search box they have today</li><li><i class="k3"></i>Your bar</li><li id="k-first" hidden><i class="k4"></i>Your first bar</li></ul>
+</section>
+
+<div id="after" hidden>
+<section class="verdict" aria-live="polite"><strong id="word"></strong><div><p id="why"></p><p><button class="link" id="show" type="button"></button></p><p class="dim" id="sure"></p></div></section>
+<p class="moved" id="moved" hidden></p>
+
+<h2>Change the plan</h2>
+<p>Each model was run with each search. What checking would change follows from the report that each answer names. The bars above show the combination you pick.</p>
+<div class="change">
+<fieldset><legend>Size of the AI model</legend><div id="models"></div></fieldset>
+<fieldset><legend>Changes to the plan</legend><div><button type="button" id="check" aria-pressed="false">People check the source</button><button type="button" id="perfect" aria-pressed="false">A perfect search</button></div></fieldset>
+</div>
+<p class="dim" id="note" style="margin-top:14px"></p>
+<details><summary>All combinations in a table</summary><div class="scroll"><table id="table"></table></div></details>
+<details><summary>Change the assumptions about time</summary><div class="assume">
+<label>People read<select id="wpm"><option value="238">238 words a minute, the average</option><option value="450">450 words a minute, skimming</option></select></label>
+<label>The model runs on<select id="speed"><option value="1">the computer in the test, without a graphics card</option><option value="0.1">one that is ten times as fast</option></select></label>
+</div></details>
+
+<h2>Read the answers</h2>
+<p id="which"></p>
+<div class="tabs" id="tabs"></div>
+<ul class="list" id="list"></ul>
+<p><button type="button" id="more" hidden></button></p>
+
+<h2>What this test showed</h2>
+<p><strong>The assistant is faster, not better.</strong> As planned it gets {{4B|right}} right and {{4B|wrong}} wrong, while people with the search box get {{search box|right}} right and {{search box|wrong}} wrong. What it saves is reading: {{4B|seconds}} seconds a question instead of {{search box|seconds}}. For the bar that was fixed before this test (70 right, 5 wrong, 20 seconds) that’s a go.</p>
+<p><strong>It can’t know what the search misses.</strong> It left {{4B|none}} questions open, and in all of them the search box hadn’t shown the right report either. The large model left the same {{9B|none}} open.</p>
+<p><strong>Checking every source eats up the gain.</strong> It catches both mistakes, but the time saved falls from {{4B|saves}} seconds to {{4B, checked|saves}}.</p>
+<p><strong>A better search made the small model worse.</strong> It went from {{2B|wrong}} wrong answers to {{2B, perfect search|wrong}}. Where an old report and a new one disagree, it tends to believe the one it reads last, and the better search puts the newest first.</p>
+</div>
+
+<h2>How it decides</h2>
+<dl class="three">
+<div><dt>Go</dt><dd>The idea clears the bar the way it was planned.</dd></div>
+<div><dt>Revise</dt><dd>It doesn’t, but at least one change that was tested gets it there. You learn which.</dd></div>
+<div><dt>Stop</dt><dd>Nothing that was tested gets it there.</dd></div>
+</dl>
+<p>The bar comes first because it’s hard to be honest later. Once you know that nine answers in 100 are wrong, ten starts to sound fine. If you move the bar after the test, the page keeps your first one in view.</p>
+<h2>What is real here</h2>
+<p>The town, its reports and the questions are made up, so that no AI can know the answers from anywhere else. Everything else is real. Three sizes of the open model Qwen3.5 answered all 100 questions on 27 December 2026, on a computer with four processor cores and no graphics card, as if the reports weren’t allowed to leave the building. Each answer was compared with the expected one and then read. Five were changed after reading, all from right to wrong.</p>
+<p>Waiting is measured, and reading is counted at 238 words a minute. People are assumed to read carefully and to find the answer whenever it’s in front of them, which flatters the search box and the checking.</p>
+<p>The questions are 40 plain ones, 20 that use other words than the report, 20 where a later report has a newer figure and 20 that the reports don’t answer. For the last kind, finding nothing counts as right. Another mix, another model or your own documents would give another verdict. That’s the reason to test.</p>
+<p>The lab also works for other ideas: it needs a bar and a table of results. <a href="https://github.com/bhav1212/decision-lab">Code, answers and rules</a></p>
+<p class="dim"><a href="https://bhaveshjain.com/projects">More projects by Bhavesh Jain</a> · <a href="https://bhaveshjain.com/impressum">Impressum</a> · <a href="https://bhaveshjain.com/datenschutz">Privacy</a></p>
+</main>
+<script type="module">
+/*DECIDE*/
+const D=/*DATA*/null;
+const $=s=>document.querySelector(s),el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,b]of Object.entries(p))a==='text'?e.textContent=b:e.setAttribute(a,b);e.append(...k);return e};
+const PARTS=['right','wrong','saves'],MAX={right:100,wrong:40,saves:60},OPTIONS=Object.keys(D.idea.options),N=D.questions.length;
+const SIZE={'2B':'Small','4B':'Medium','9B':'Large'},KIND={plain:'Uses the words of the report',reworded:'Uses other words than the report',changed:'A later report has a newer figure',absent:'The reports don’t say'};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const bar={...D.idea.bar};
+let first=null,running=false,pick={model:'4B',check:false,perfect:false},wpm=238,speed=1,tab='wrong',long=false,rows=[],result=null;
+
+const nameOf=p=>p.model+(p.perfect?', perfect search':'')+(p.check?', checked':'');
+const cost=r=>r[1]*speed+r[2]*60/wpm; // seconds of waiting and reading
+const LETTER={r:'right',n:'none',w:'wrong'};
+function build(){rows=Object.entries(D.rows).flatMap(([option,list])=>list.map((r,i)=>({item:D.questions[i].id,option,outcome:LETTER[r[0]],seconds:cost(r),cents:r[1]*speed*14/3600})))}
+const secs=x=>Math.round(x)+(Math.round(x)===1?' second':' seconds'),per=x=>String(Math.round(x));
+const says={right:v=>['at least ',v,' of 100'],wrong:v=>['at most ',v,' of 100'],saves:v=>['at least ',v,v==1?' second':' seconds']};
+const place=(part,v)=>`calc(var(--w)/2 + (100% - var(--w))*${Math.max(0,Math.min(1,v/MAX[part]))})`;
+const list=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a.at(-1):a[0];
+const track=part=>$(`.track[data-part=${part}]`);
+
+function drawBar(part){
+ const t=track(part),v=bar[part],o=t.querySelector('output'),[a,b,c]=says[part](v);
+ o.replaceChildren(a,el('b',{text:b}),c);
+ const input=t.querySelector('input');input.value=v;input.setAttribute('aria-valuetext',a+b+c);
+ const z=t.querySelector('.zone');
+ if(part==='wrong'){z.style.left=0;z.style.right='auto';z.style.width=place(part,v);z.style.borderRadius='5px 0 0 5px'}
+ else{z.style.left=place(part,v);z.style.right=0;z.style.width='auto';z.style.borderRadius='0 5px 5px 0'}
+ const f=t.querySelector('.first');f.hidden=!first||first[part]===v;if(first)f.style.left=`calc(${place(part,first[part])} - 1.5px)`;
+}
+function drawFill(part,value,ease){
+ const f=track(part).querySelector('.fill');f.hidden=false;f.classList.toggle('ease',ease&&!calm);
+ f.style.width=value>0?place(part,value):'0px';f.classList.toggle('bad',part==='wrong');
+}
+function drawGot(part,m,today){
+ const p=track(part).querySelector('.got'),v=part==='saves'?today.seconds-m.seconds:m[part],ok=!misses({...D.idea.bar,...bar},today,m).includes(part);
+ const mark=el('span',{class:'mark'+(ok?'':' no'),role:'img','aria-label':ok?'Clears the bar:':'Misses the bar:',text:ok?'✓':'✗'});
+ const text={right:[el('b',{text:per(v)}),` right. The search box: ${per(today.right)}.`],wrong:[el('b',{text:per(v)}),` wrong. The search box: ${per(today.wrong)}.`+(v?'':' None in 100 can still mean 3 in 100 in the long run.')],
+  saves:v>=0?[el('b',{text:secs(v)}),` saved: ${secs(m.seconds)} instead of ${secs(today.seconds)} with the search box.`]:[el('b',{text:secs(-v)}),` lost: ${secs(m.seconds)} instead of ${secs(today.seconds)} with the search box.`]}[part];
+ p.replaceChildren(mark,...text);
+}
+function drawToday(){for(const part of['right','wrong']){const t=track(part).querySelector('.today');t.hidden=false;t.style.left=`calc(${place(part,result.measured[D.idea.today][part])} - 1.5px)`}}
+
+const SHORT={right:'gives too few right answers',saves:'saves too little time',cents:'costs too much'};
+const faults=f=>list([...f.includes('right')&&f.includes('wrong')?['gives too few right answers and too many wrong ones']:f.includes('right')?[SHORT.right]:f.includes('wrong')?['gives too many wrong answers']:[],...['saves','cents'].filter(p=>f.includes(p)).map(p=>SHORT[p])]);
+function verdict(){
+ result=decide({...D.idea,bar},rows);
+ const r=result;
+ $('#word').textContent={go:'Go',revise:'Revise',stop:'Stop'}[r.verdict];
+ $('#why').textContent=r.verdict==='go'?'It clears your bar as planned.'
+  :r.verdict==='revise'?`As planned it ${faults(r.failed)}. It clears your bar with ${list(r.changes.map(c=>c==='people check the source'?'people checking the source':c))}.`
+  :`As planned it ${faults(r.failed)}. None of the changes that were tested clears your bar either.`;
+ const target=r.option??D.idea.plan,show=$('#show');
+ show.hidden=nameOf(pick)===target;show.textContent=r.verdict==='revise'?'See it with that change':'Back to the plan';show.dataset.to=target;
+ $('#sure').textContent=r.same>=.985?'With another 100 questions like these, the verdict would almost certainly be the same.':`With another 100 questions like these, the verdict would be the same about ${Math.round(100*r.same)} times in 100.`;
+ const moved=first?PARTS.filter(p=>first[p]!==bar[p]):[];
+ $('#moved').hidden=!moved.length;$('#k-first').hidden=!moved.length;
+ if(moved.length){
+  const before=decide({...D.idea,bar:{...bar,...first}},rows,{draws:1}).verdict,easier=moved.some(p=>p==='wrong'?bar[p]>first[p]:bar[p]<first[p]);
+  $('#moved').replaceChildren(`${easier?'You lowered the bar':'You raised the bar'} after seeing the results. ${before===r.verdict?'The verdict is the same as before.':`With your first one it was ${before}.`} `,el('button',{class:'link',type:'button',id:'back',text:'Back to my first bar'}));
+  $('#back').onclick=()=>{Object.assign(bar,first);draw()};
+ }
+}
+function draw(){
+ PARTS.forEach(drawBar);
+ if(!first||running)return;
+ verdict();
+ const m=result.measured[nameOf(pick)],today=result.measured[D.idea.today];
+ for(const part of PARTS){drawFill(part,part==='saves'?today.seconds-m.seconds:m[part],true);drawGot(part,m,today)}
+ drawToday();
+ for(const b of $('#models').children)b.setAttribute('aria-pressed',b.dataset.m===pick.model);
+ $('#check').setAttribute('aria-pressed',pick.check);$('#perfect').setAttribute('aria-pressed',pick.perfect);
+ $('#note').textContent=pick.perfect?'A perfect search always puts the report with the answer first. Nobody can build one. It shows how much better the assistant could get if only the search improved.':pick.check?'People open the report that the assistant names before they believe it. That catches most mistakes and costs reading time.':'';
+ table();answers();
+}
+function table(){
+ const today=result.measured[D.idea.today],line=(name,m,ok)=>el('tr',{},el('td',{},...name),...[per(m.right),per(m.wrong),per(m.none),per(m.seconds),m.cents.toFixed(2),ok].map(x=>el('td',{text:x})));
+ const title=o=>{const[m,...c]=o.split(', ');return `${SIZE[m]} model (${m})`+(c.length?', '+c.join(', '):'')};
+ $('#table').replaceChildren(el('thead',{},el('tr',{},...['Per 100 questions','Right','Wrong','Nothing found','Seconds each','Cents each','Clears your bar'].map(text=>el('th',{scope:'col',text})))),
+  el('tbody',{},line(['Search box, today'],today,''),...OPTIONS.map(o=>line([title(o)],result.measured[o],misses({...D.idea.bar,...bar},today,result.measured[o]).length?'no':'yes'))));
+}
+
+const report=id=>D.reports.find(r=>r.id===id);
+function answers(){
+ const option=nameOf(pick),run=D.answers[pick.model+(pick.perfect?'-perfect':'-usual')],own=D.rows[option];
+ const count=k=>own.filter(r=>LETTER[r[0]]===k).length;
+ $('#which').textContent=`What the ${SIZE[pick.model].toLowerCase()} model said${pick.perfect?' with a perfect search':''}${pick.check?', and where people ended up after checking':''}.`;
+ $('#tabs').replaceChildren(...[['wrong','Wrong'],['none','Nothing found'],['right','Right']].map(([k,text])=>{const b=el('button',{type:'button','aria-pressed':k===tab,text:`${text} ${count(k)}`});b.onclick=()=>{tab=k;long=false;answers();$(`#tabs [aria-pressed=true]`).focus()};return b}));
+ const hits=own.map((r,i)=>i).filter(i=>LETTER[own[i][0]]===tab),shown=long?hits:hits.slice(0,8);
+ $('#list').replaceChildren(...(hits.length?shown.map(i=>{
+  const q=D.questions[i],[found,answer,from]=run[i],source=report(from),place=q.found.findIndex(id=>q.reports.includes(id));
+  const box=!q.reports.length?'The search box shows three reports, none of them with the answer.':place>=0?`The search box puts the right report ${['first','second','third'][place]}.`:q.found.includes(q.old)?'The search box shows only the older report.':'The search box doesn’t show the right report.';
+  const said=el('div',{},el('small',{text:'The assistant said'}),el('p',{text:found?answer:'The reports don’t say.'}),el('small',{text:found&&source?`From report ${from}: ${source.title}, ${source.date}`:''}));
+  const why=D.corrections[pick.model+(pick.perfect?'-perfect':'-usual')+q.id];
+  if(why&&!pick.check)said.append(el('small',{text:`Counted as wrong after reading: ${why}`}));
+  const truth=el('div',{},el('small',{text:'Right answer'}),el('p',{text:q.reports.length?q.answer:'The reports don’t say.'}),el('small',{text:(q.reports.length?`Report ${q.reports[0]}: ${report(q.reports[0]).title}, ${report(q.reports[0]).date}. `:'')+box}));
+  const ids=[...new Set([found&&source?from:0,...q.reports.slice(0,1),q.old??0])].filter(Boolean);
+  const li=el('li',{},el('h3',{},q.question,el('small',{text:KIND[q.kind]})),said,truth);
+  if(ids.length)li.append(el('details',{},el('summary',{text:ids.length>1?'Read the reports':'Read the report'}),...ids.map(id=>{const r=report(id);return el('div',{class:'report'},el('h3',{text:`${id}. ${r.title}`}),el('small',{text:`${r.date}, ${r.author}`}),el('p',{style:'margin-top:8px',text:r.text}))})));
+  return li;
+ }):[el('li',{},el('p',{text:'None.'}))]));
+ $('#more').hidden=long||hits.length<=8;$('#more').textContent=`Show all ${hits.length}`;
+}
+
+function finish(){
+ running=false;$('#after').hidden=false;$('#keys').hidden=false;$('#run').hidden=true;
+ $('#status').textContent='Now move the bars if you like. Your first bar stays marked.';draw();
+ $('.verdict').scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'});
+}
+$('#run').onclick=()=>{
+ first={right:bar.right,wrong:bar.wrong,saves:bar.saves};running=true;$('#run').disabled=true;
+ document.querySelectorAll('.lane input').forEach(i=>i.disabled=true);
+ const done=()=>{document.querySelectorAll('.lane input').forEach(i=>i.disabled=false);finish()};
+ if(calm)return done();
+ const own=D.rows[D.idea.plan],today=D.rows[D.idea.today],sum={right:0,wrong:0,saves:0},t0=performance.now(),TIME=4200;let k=0;
+ (function step(now){
+  const upto=Math.min(N,Math.floor((now-t0)/TIME*N));
+  for(;k<upto;k++){const i=D.order[k];if(own[i][0]==='r')sum.right++;if(own[i][0]==='w')sum.wrong++;sum.saves+=(cost(today[i])-cost(own[i]))/N}
+  for(const p of PARTS)drawFill(p,p==='saves'?sum.saves:sum[p]*100/N,false);
+  $('#status').textContent=`Question ${Math.max(1,k)} of ${N}`;
+  k<N?requestAnimationFrame(step):setTimeout(done,350);
+ })(t0);
+};
+for(const part of PARTS)track(part).querySelector('input').oninput=e=>{bar[part]=+e.target.value;draw()};
+$('#models').append(...Object.entries(SIZE).map(([m,text])=>{const b=el('button',{type:'button','data-m':m,text});b.onclick=()=>{pick.model=m;long=false;draw()};return b}));
+$('#check').onclick=()=>{pick.check=!pick.check;long=false;draw()};
+$('#perfect').onclick=()=>{pick.perfect=!pick.perfect;long=false;draw()};
+$('#show').onclick=e=>{const to=e.target.dataset.to;pick={model:to.slice(0,2),perfect:to.includes('perfect'),check:to.includes('checked')};draw()};
+$('#more').onclick=()=>{long=true;answers()};
+$('#wpm').onchange=e=>{wpm=+e.target.value;build();draw()};
+$('#speed').onchange=e=>{speed=+e.target.value;build();draw()};
+build();draw();
+</script>
+</body>
+</html>

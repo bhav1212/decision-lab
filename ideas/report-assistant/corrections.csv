@@ -1,0 +1,6 @@
+id,run,outcome,reason
+T022,4B-usual,wrong,"It says that the bars paid 62,000 euros. That was the whole cost, and they paid half."
+T022,4B-perfect,wrong,"It says that the bars paid 62,000 euros. That was the whole cost, and they paid half."
+T047,4B-perfect,wrong,"It says that the anglers clean the stream. They clean the sensors."
+T047,9B-perfect,wrong,"It says that the anglers clean the stream. They clean the sensors."
+T078,2B-perfect,wrong,"It says three hours, which is the old rule. The pattern matched the price of 2 euros."
